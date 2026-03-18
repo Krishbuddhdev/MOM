@@ -1,0 +1,247 @@
+@model MOM.Models.DepartmentModel
+@{
+    ViewData["Title"] = (Model?.DepartmentID > 0 ? "Edit Department" : "Add Department") + " - MOM";
+}
+
+<style>
+    :root {
+        --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        --card-bg: #1a1f2e;
+        --text-primary: #e4e6eb;
+        --text-secondary: #8b92a8;
+        --border-color: #2a2f3f;
+    }
+
+    .dept-add-edit-content {
+        max-width: 900px;
+        margin: 0 auto;
+        position: relative;
+        z-index: 1;
+    }
+
+    .page-header {
+        margin-bottom: 35px;
+    }
+
+    .page-title {
+        font-size: 32px;
+        font-weight: 800;
+        background: var(--primary-gradient);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin-bottom: 8px;
+    }
+
+    .breadcrumb {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        font-size: 14px;
+        color: var(--text-secondary);
+    }
+
+    .breadcrumb a {
+        color: var(--text-secondary);
+        text-decoration: none;
+        transition: color 0.3s ease;
+    }
+
+    .breadcrumb a:hover {
+        color: #667eea;
+    }
+
+    .card {
+        background: rgba(26, 31, 46, 0.6);
+        backdrop-filter: blur(20px);
+        border: 1px solid var(--border-color);
+        border-radius: 20px;
+        overflow: hidden;
+    }
+
+    .card-header {
+        padding: 25px 30px;
+        border-bottom: 1px solid var(--border-color);
+        background: rgba(102, 126, 234, 0.05);
+    }
+
+    .card-title {
+        font-size: 20px;
+        font-weight: 700;
+        color: var(--text-primary);
+        margin: 0;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .card-body {
+        padding: 30px;
+    }
+
+    .form-group {
+        margin-bottom: 25px;
+    }
+
+    .form-label {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 600;
+        color: var(--text-primary);
+        margin-bottom: 10px;
+        font-size: 14px;
+    }
+
+    .form-label i {
+        color: #667eea;
+    }
+
+    .form-control {
+        background: rgba(20, 24, 36, 0.8) !important;
+        border: 1px solid var(--border-color) !important;
+        border-radius: 12px !important;
+        color: var(--text-primary) !important;
+        padding: 12px 15px !important;
+        transition: all 0.3s ease !important;
+    }
+
+    .form-control:focus {
+        border-color: #667eea !important;
+        box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1) !important;
+    }
+
+    .required {
+        color: #ff6b6b;
+    }
+
+    .form-actions {
+        display: flex;
+        gap: 15px;
+        margin-top: 40px;
+        padding-top: 25px;
+        border-top: 1px solid var(--border-color);
+    }
+
+    .btn {
+        padding: 12px 25px;
+        border-radius: 12px;
+        font-weight: 700;
+        transition: all 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        border: none;
+        cursor: pointer;
+        text-decoration: none;
+        font-size: 14px;
+    }
+
+    .btn-success {
+        background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        color: white;
+        box-shadow: 0 8px 20px rgba(79, 172, 254, 0.3);
+    }
+
+    .btn-success:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 25px rgba(79, 172, 254, 0.4);
+    }
+
+    .btn-outline {
+        background: transparent;
+        border: 1px solid var(--border-color);
+        color: var(--text-secondary);
+    }
+
+    .btn-outline:hover {
+        background: var(--border-color);
+        color: var(--text-primary);
+    }
+</style>
+
+<div class="dept-add-edit-content">
+    <div class="page-header">
+        <h1 class="page-title">@(Model?.DepartmentID > 0 ? "Edit Department" : "Add New Department")</h1>
+        <div class="breadcrumb">
+            <a asp-controller="Home" asp-action="Index"><i class="bi bi-house-door"></i> Home</a>
+            <span>/</span>
+            <a asp-controller="Department" asp-action="DepartmentList">Departments</a>
+            <span>/</span>
+            <span>@(Model?.DepartmentID > 0 ? "Edit" : "Add New")</span>
+        </div>
+    </div>
+
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger" style="background: rgba(255, 107, 107, 0.1); border: 1px solid #ff6b6b; color: #ff6b6b; padding: 15px; border-radius: 12px; margin-bottom: 25px; display: flex; align-items: center; gap: 10px;">
+            <i class="bi bi-exclamation-triangle-fill"></i>
+            <div>@TempData["ErrorMessage"]</div>
+        </div>
+    }
+
+    <div class="card">
+        <div class="card-header">
+            <h5 class="card-title">
+                <i class="bi bi-building"></i>
+                Department Member Information
+            </h5>
+        </div>
+        <div class="card-body">
+            <form asp-action="saveDepartment" asp-controller="Department" method="post">
+                @Html.AntiForgeryToken()
+                <input type="hidden" asp-for="DepartmentID" />
+
+                <div class="row">
+                    <div class="col-md-8">
+                        <!-- Department Name -->
+                        <div class="form-group">
+                            <label asp-for="DepartmentName" class="form-label">
+                                <i class="bi bi-building"></i>
+                                Department Name <span class="required">*</span>
+                            </label>
+                            <input asp-for="DepartmentName" class="form-control" placeholder="e.g., Human Resources" />
+                            <span asp-validation-for="DepartmentName" class="text-danger small"></span>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <!-- Department Code -->
+                        <div class="form-group">
+                            <label asp-for="DepartmentCode" class="form-label">
+                                <i class="bi bi-hash"></i>
+                                Dept Code
+                            </label>
+                            <input asp-for="DepartmentCode" class="form-control" placeholder="e.g., HR01" maxlength="10" />
+                            <span asp-validation-for="DepartmentCode" class="text-danger small"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Description -->
+                <div class="form-group">
+                    <label asp-for="Description" class="form-label">
+                        <i class="bi bi-text-paragraph"></i>
+                        Description
+                    </label>
+                    <textarea asp-for="Description" class="form-control" rows="4" placeholder="Briefly describe the department's role..."></textarea>
+                    <span asp-validation-for="Description" class="text-danger small"></span>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-success">
+                        <i class="bi bi-save"></i>
+                        Save Department
+                    </button>
+                    <a asp-action="DepartmentList" class="btn btn-outline">
+                        <i class="bi bi-x-circle"></i>
+                        Cancel
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

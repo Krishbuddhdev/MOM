@@ -1,0 +1,142 @@
+﻿@model MOM.Models.MeetingTypeModel
+@{
+    // Inherits _Layout.cshtml
+}
+<link rel="stylesheet" href="~/assets/css/AddEdit.css" />
+
+<!-- Page Header -->
+<div class="page-header">
+    <h1 class="page-title">Add New Meeting Type</h1>
+    <div class="breadcrumb">
+        <a asp-controller="Home" asp-action="Index">
+            <i class="bi bi-house-door"></i> Home
+        </a>
+        <span>/</span>
+        <a asp-controller="MeetingType" asp-action="MeetingTypeList">
+            Meeting Type
+        </a>
+        <span>/</span>
+        <span>Add New</span>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <h5 class="card-title">
+            <i class="bi bi-building"></i>
+            Meeting Type Information
+        </h5>
+    </div>
+
+     <hr />
+    @if (TempData["successMessage"] != null)
+    {
+        <div class="alert alert-success m-3">@TempData["successMessage"]</div>
+    }
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger m-3">@TempData["ErrorMessage"]</div>
+    }
+    <hr />
+
+    <div class="card-body">
+
+        <div class="info-box">
+            <i class="bi bi-info-circle"></i>
+            <div class="info-box-content">
+                <div class="info-box-title">Quick Tip</div>
+                <div class="info-box-text">
+                    All fields marked with * are required.
+                </div>
+            </div>
+        </div>
+
+        <form asp-action="SaveMeetingType"
+              asp-controller="MeetingType"
+              method="post">
+
+            @* @Html.AntiForgeryToken() *@
+
+            <input type="hidden" asp-for="MeetingTypeID" />
+             <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <!-- Meeting Type -->
+            <div class="form-group">
+                <label asp-for="MeetingTypeName" class="form-label">
+                    <i class="bi bi-building"></i>
+                    Meeting Type
+                    <span class="required">*</span>
+                </label>
+
+                <div class="input-group">
+                    <i class="bi bi-building input-icon"></i>
+                    <input asp-for="MeetingTypeName"
+                           class="form-control"
+                           placeholder="Enter Meeting Type Name" />
+                </div>
+
+                <span asp-validation-for="MeetingTypeName"
+                      class="text-danger"></span>
+            </div>
+
+            <!-- Remarks -->
+            <div class="form-group">
+                <label asp-for="Remarks" class="form-label">
+                    <i class="bi bi-card-text"></i>
+                    Remarks
+                </label>
+
+                <textarea asp-for="Remarks"
+                          class="form-control"
+                          rows="4"
+                          placeholder="Enter remarks..."
+                          style="resize: vertical; min-height: 100px;">
+                </textarea>
+
+                <span asp-validation-for="Remarks"
+                      class="text-danger"></span>
+            </div>
+
+            <!-- Buttons -->
+            <div class="form-actions">
+                <a class="btn btn-outline"
+                   asp-controller="MeetingType"
+                   asp-action="MeetingTypeList">
+                   <i class="bi bi-arrow-left"></i>
+                    Back to List
+                </a>
+
+                <button type="reset" class="btn btn-secondary">
+                    <i class="bi bi-arrow-clockwise"></i>
+                    Reset
+                </button>
+
+                <button type="submit" class="btn btn-success">
+                    <i class="bi bi-check-circle"></i>
+                    Save Meeting Type
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.5/jquery.validate.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validation-unobtrusive/4.0.0/jquery.validate.unobtrusive.min.js"></script>
+<script>
+    // Form validation visual feedback
+    document.querySelectorAll('.form-control').forEach(input => {
+        input.addEventListener('blur', function() {
+            if (this.value.trim() !== '') {
+                this.style.borderColor = 'rgba(79, 172, 254, 0.5)';
+            }
+        });
+    });
+
+    // Auto-resize textarea
+    document.querySelectorAll('textarea').forEach(textarea => {
+        textarea.addEventListener('input', function() {
+            this.style.height = 'auto';
+            this.style.height = this.scrollHeight + 'px';
+        });
+    });
+</script>

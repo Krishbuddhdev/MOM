@@ -1,0 +1,95 @@
+@model MOM.Models.MeetingVenueModel
+
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<link rel="stylesheet" href="~/assets/css/AddEdit.css" />
+
+<!-- Page Header -->
+<div class="page-header">
+    <h1 class="page-title">@(Model != null && Model.MeetingVenueID > 0 ? "Edit Venue" : "Add New Venue")</h1>
+    <div class="breadcrumb">
+        <a asp-controller="Home" asp-action="Index">
+            <i class="bi bi-house-door"></i> Home
+        </a>
+        <span>/</span>
+        <a asp-controller="MeetingVenue" asp-action="MeetingVenueList">
+            Venue
+        </a>
+        <span>/</span>
+        <span>@(Model != null && Model.MeetingVenueID > 0 ? "Edit" : "Add New")</span>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <h5 class="card-title">
+            <i class="bi bi-building"></i>
+            Venue Information
+        </h5>
+    </div>
+
+    <div class="card-body">
+
+        <div class="info-box">
+            <i class="bi bi-info-circle"></i>
+            <div class="info-box-content">
+                <div class="info-box-title">Quick Tip</div>
+                <div class="info-box-text">
+                    All fields marked with * are required.
+                </div>
+            </div>
+        </div>
+
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+        <form asp-action="SaveVenue"
+              asp-controller="MeetingVenue"
+              method="post">
+
+
+            <input type="hidden" asp-for="MeetingVenueID" />
+            <!-- Venue Name -->
+            <div class="form-group">
+                <label class="form-label">
+                    <i class="bi bi-building"></i>
+                    Venue Name
+                    <span class="required">*</span>
+                </label>
+
+                <div class="input-group">
+                    <i class="bi bi-building input-icon"></i>
+                    <input type="text" asp-for="MeetingVenueName"
+                           class="form-control"
+                           placeholder="Enter Venue Name" />
+                </div>
+
+                <span asp-validation-for="MeetingVenueName"
+                      class="text-danger"></span>
+            </div>
+
+            <!-- Buttons -->
+            <div class="form-actions">
+                <a class="btn btn-outline"
+                   asp-controller="MeetingVenue"
+                   asp-action="MeetingVenueList">
+                    Back to List
+                </a>
+
+                <button type="reset" class="btn btn-secondary">
+                    Reset
+                </button>
+
+                <button type="submit" class="btn btn-success">
+                    @(Model != null && Model.MeetingVenueID > 0 ? "Update Venue" : "Create Venue")
+                </button>
+            </div>
+
+        </form>
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.5/jquery.validate.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validation-unobtrusive/4.0.0/jquery.validate.unobtrusive.min.js"></script>

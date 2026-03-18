@@ -1,0 +1,1676 @@
+D:\6th sem Btech\.NET\Project\MOM\MOM\bin\Debug\net10.0\appsettings.Development.json
+D:\6th sem Btech\.NET\Project\MOM\MOM\bin\Debug\net10.0\appsettings.json
+D:\6th sem Btech\.NET\Project\MOM\MOM\bin\Debug\net10.0\MOM.staticwebassets.runtime.json
+D:\6th sem Btech\.NET\Project\MOM\MOM\bin\Debug\net10.0\MOM.staticwebassets.endpoints.json
+D:\6th sem Btech\.NET\Project\MOM\MOM\bin\Debug\net10.0\MOM.exe
+D:\6th sem Btech\.NET\Project\MOM\MOM\bin\Debug\net10.0\MOM.deps.json
+D:\6th sem Btech\.NET\Project\MOM\MOM\bin\Debug\net10.0\MOM.runtimeconfig.json
+D:\6th sem Btech\.NET\Project\MOM\MOM\bin\Debug\net10.0\MOM.dll
+D:\6th sem Btech\.NET\Project\MOM\MOM\bin\Debug\net10.0\MOM.pdb
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\MOM.GeneratedMSBuildEditorConfig.editorconfig
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\MOM.AssemblyInfoInputs.cache
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\MOM.AssemblyInfo.cs
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\MOM.csproj.CoreCompileInputs.cache
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\MOM.MvcApplicationPartsAssemblyInfo.cache
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\MOM.RazorAssemblyInfo.cache
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\MOM.RazorAssemblyInfo.cs
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\scopedcss\bundle\MOM.styles.css
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\scopedcss\projectbundle\MOM.bundle.scp.css
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\06cozjskh2-{0}-ye550511jm-ye550511jm.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ebg96rvb19-{0}-1btxpmx81r-1btxpmx81r.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\bs29xfjatu-{0}-8q78rmbpvf-8q78rmbpvf.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ru3dclc4zh-{0}-ive1fon2cn-ive1fon2cn.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\hzhmyzy93d-{0}-desdzcnoj1-desdzcnoj1.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\csa1m2bdgx-{0}-dnf7dhsljn-dnf7dhsljn.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\f2naxgyorq-{0}-hjm2tnjnhn-hjm2tnjnhn.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\p01ju0xziy-{0}-xu6geec8od-xu6geec8od.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\z6h0l8vo4l-{0}-mxneg49f1y-mxneg49f1y.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\sv3r3zaati-{0}-7bfv779k36-7bfv779k36.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\cgxle01m31-{0}-jwa1bmm0tt-jwa1bmm0tt.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\0nd249isil-{0}-soqi5c11ed-soqi5c11ed.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\aa5g84h272-{0}-macq4x42jj-macq4x42jj.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\g2fmcikfko-{0}-bxiymeek5l-bxiymeek5l.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\b8xd8y5o4h-{0}-33x3d0sxjr-33x3d0sxjr.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\53ftl4aseo-{0}-kpcjzrmtz3-kpcjzrmtz3.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\4yka040o21-{0}-qmxcom18xw-qmxcom18xw.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\75k265wvdd-{0}-6g9bmn0qbn-6g9bmn0qbn.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ydkncqj03o-{0}-wrw15yqr9v-wrw15yqr9v.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\x1basa1xxu-{0}-oblighs122-oblighs122.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\qq1j7wrbn5-{0}-ciu8nsl1as-ciu8nsl1as.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\8wwzj9ic6n-{0}-6b164h0wwb-6b164h0wwb.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\5gcl67e0gr-{0}-muulo9413e-muulo9413e.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\0ed5f2vk0r-{0}-5aafp9r8xd-5aafp9r8xd.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\7cv989o2rr-{0}-grg3ncm905-grg3ncm905.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\c4wthqmxf2-{0}-nm2dbeqsgx-nm2dbeqsgx.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\03n8cqjdlo-{0}-d5tf6u1a9n-d5tf6u1a9n.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\rmd4l4t9b5-{0}-aqhx9m0mdo-aqhx9m0mdo.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ydrxpyukg7-{0}-yhtq6le8k4-yhtq6le8k4.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\c2eq4mj80q-{0}-cu2y07ff4g-cu2y07ff4g.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\bn8xqqimhe-{0}-7c39kfhktm-7c39kfhktm.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\3s7v1tdr5b-{0}-42olzl9vyj-42olzl9vyj.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\9hsuunzb9g-{0}-bksbu3h6ky-bksbu3h6ky.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\a3fjqlwafv-{0}-23rle9p4ts-23rle9p4ts.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\bhvan4b93b-{0}-0s737lq75i-0s737lq75i.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\71axfjmefw-{0}-e1f1taxdyt-e1f1taxdyt.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\vlck5od7d7-{0}-4ozvc5mflj-4ozvc5mflj.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\uz7ywqj45n-{0}-s3m4vvi4w3-s3m4vvi4w3.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\obrkjn7d95-{0}-m9v95kxhco-m9v95kxhco.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\emsgb9rjxv-{0}-km09paj2x1-km09paj2x1.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\cx2uqvfiwk-{0}-garerei2dg-garerei2dg.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ad6olwuju6-{0}-3nrkdr1149-3nrkdr1149.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ywjpmwccli-{0}-ax2y67r1mw-ax2y67r1mw.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\88rckt1nme-{0}-78n5mxg75s-78n5mxg75s.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\55hddy2ezd-{0}-oht9row9vi-oht9row9vi.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\1suei7l0wd-{0}-pllamxfz1g-pllamxfz1g.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\uq84odn3tn-{0}-44kqqadgr5-44kqqadgr5.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\5nr6kqenb6-{0}-u0e5tkdb0o-u0e5tkdb0o.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\cj22u9565z-{0}-b8wul77q0p-b8wul77q0p.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\0ge9tn0v6i-{0}-6i9jof1t65-6i9jof1t65.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\snm3iaxjlc-{0}-swfaw2f6v8-swfaw2f6v8.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\2gpc2ljn5x-{0}-ygmqaffb7m-ygmqaffb7m.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\93dxphfc2w-{0}-6y1w587qeu-6y1w587qeu.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\hnm55vw8xr-{0}-qdd0ofy7yn-qdd0ofy7yn.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\jxvd5of0ds-{0}-ho0d1k5s6r-ho0d1k5s6r.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\gmc93n5o0m-{0}-4udlh72t27-4udlh72t27.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\vov3yo3xb0-{0}-26f9b7qkas-26f9b7qkas.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ze7iviu0xk-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\syhp24s8o9-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\uos113jp9r-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\sa80mqbfiy-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\r6xsz091js-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\muj0cbjcxq-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\hekmcauh3h-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\a14isvk5fo-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\vi3mbofuyl-{0}-ub07r2b239-ub07r2b239.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\rblmekigug-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\za0i3kqyhf-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\jj17xy0ppa-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\3vo7iojdtg-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\0lzj16ldly-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\0n0ymguddy-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\invewfvyyz-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\p2v3cxyrtl-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\sl3b78apvj-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\2nz2rin9t8-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\cvaupfu82r-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\stgk7xib8b-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\iicx2kdlpr-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\1du65ycvpu-{0}-06098lyss8-06098lyss8.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\p5qgjgmg0y-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\b4i1hhoqc9-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\0o399k66dt-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\dwciv0wbjc-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\gahbsgpluu-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\3r4lbeoub7-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\02uatsgluz-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\bsdnshjuln-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\cxgot0kuxt-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\bmzebg4w4z-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\gy1bmp6hh1-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\gto01e28id-{0}-493y06b0oq-493y06b0oq.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\zgpvp9oxrk-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\63tk3psudh-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ce8ugv6n64-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\v8cxqn6wdq-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\k7hyiki53d-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\c0ju0vwjic-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\rdekrh8jva-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\hc91mv42s9-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\x0dx6cmqdt-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\0mhruio1pl-{0}-l1e4ka8ihh-l1e4ka8ihh.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\h0axmq0ph1-{0}-fiys9o3a1r-fiys9o3a1r.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\j2qntm1lyp-{0}-q9wpiwz2yt-q9wpiwz2yt.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\uofwc3x8h0-{0}-26dpz2j6td-26dpz2j6td.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\us6zxyf4i8-{0}-d155qmw4en-d155qmw4en.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ztb906mq0y-{0}-3syr3i6nkq-3syr3i6nkq.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\u5ir58smzx-{0}-xe8w7kdjf1-xe8w7kdjf1.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\bw2h227m74-{0}-ia277sb9mq-ia277sb9mq.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\09bdlgtb8n-{0}-6rc4yphg3u-6rc4yphg3u.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\gkr57pd6z8-{0}-gus50xiow7-gus50xiow7.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\0j82ei3157-{0}-byfxa2q433-byfxa2q433.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\nczmrzll9p-{0}-dub3jmfsej-dub3jmfsej.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\gj137bp08o-{0}-793wl5mjvj-793wl5mjvj.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\mvsvz1w4rx-{0}-g0o4588csz-g0o4588csz.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\57nasstpvg-{0}-npai89qr2g-npai89qr2g.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\zjvyv65s7v-{0}-p7rq9v56be-p7rq9v56be.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\hsoqcj6knt-{0}-hoz3n3fble-hoz3n3fble.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\wwl0stqcfy-{0}-q5bu31jsre-q5bu31jsre.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\oxi4b5lua3-{0}-6khq6orp26-6khq6orp26.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\xpfydet9ys-{0}-op2htdhwmk-op2htdhwmk.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\di7xcvxqfl-{0}-5npb2eflvz-5npb2eflvz.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\b5r6aakv6m-{0}-w176c2voxc-w176c2voxc.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\vpmkxo5hxz-{0}-w176c2voxc-w176c2voxc.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\v8bnjuyq2k-{0}-amtrfovbvr-amtrfovbvr.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\z22r8dpp99-{0}-iwrw2mob84-iwrw2mob84.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\xbph3xjun0-{0}-9dpxm548qz-9dpxm548qz.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\yheq0d5tu9-{0}-hvaeszwkne-hvaeszwkne.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\3oqhigl8v5-{0}-kx3cwpk1ir-kx3cwpk1ir.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\klj9o6ur3y-{0}-fvu7mpv3tu-fvu7mpv3tu.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\qn5t8d275o-{0}-5yr1v78l1b-5yr1v78l1b.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\h3fdu1s649-{0}-0kqpqjwhch-0kqpqjwhch.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\cqe2yw0fee-{0}-60cly14dx9-60cly14dx9.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\q6xi64vssf-{0}-7tc8l4n187-7tc8l4n187.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ie8uzcf4qx-{0}-8nme53eake-8nme53eake.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\n67zp89ffi-{0}-4u5wbjocjp-4u5wbjocjp.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\wd29pvwsjp-{0}-0avqq5jqjq-0avqq5jqjq.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\3c5imgu649-{0}-rz1207cl6p-rz1207cl6p.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\wttjknkk4y-{0}-z4np57r40p-z4np57r40p.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\994rkbwku2-{0}-zdybs0gz2x-zdybs0gz2x.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\1w3hxwk72k-{0}-qtng922eca-qtng922eca.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\rzwcrqhh67-{0}-d5fhj7x1da-d5fhj7x1da.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\fr3wwlw678-{0}-04ouavtqae-04ouavtqae.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\q0e5h3hnur-{0}-etzs2n9rmc-etzs2n9rmc.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\gd5yzdrj6z-{0}-qr24nch3d6-qr24nch3d6.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\hlq7905zmh-{0}-4ci4rvdc12-4ci4rvdc12.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\7rt7qh3zao-{0}-lpl8tratio-lpl8tratio.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\wnadejspng-{0}-ypojrgjh6b-ypojrgjh6b.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\av6ij613t5-{0}-4ci4rvdc12-4ci4rvdc12.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\3jl09tcyj1-{0}-jkpbbuxutj-jkpbbuxutj.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\1uceoxm7jj-{0}-4nmkrojrvh-4nmkrojrvh.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\4yc7gcvvk4-{0}-2uz50l53ux-2uz50l53ux.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\uo9q0ac1qo-{0}-l9b6kbh2qk-l9b6kbh2qk.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\9gxdcwemjp-{0}-5asm2znyvh-5asm2znyvh.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\d8y9zphlcd-{0}-7v10ce6pz0-7v10ce6pz0.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\mgvov4738q-{0}-w1hifj9h6x-w1hifj9h6x.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\d6h0majzwz-{0}-2a5arjvktv-2a5arjvktv.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\3vvl6nus0z-{0}-gv9pi29j6k-gv9pi29j6k.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\clkjtgxndy-{0}-z4z4oqd1dn-z4z4oqd1dn.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\8ldmv2rrhb-{0}-f0tc703sj7-f0tc703sj7.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\5tabh207fv-{0}-qi3mvvbyab-qi3mvvbyab.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\daopphopt6-{0}-dksj989yc3-dksj989yc3.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\mg6fujsjrm-{0}-3ctmmvxtq3-3ctmmvxtq3.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\nzzw4mcgta-{0}-vm8vd1igla-vm8vd1igla.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\zz625gfi57-{0}-3bun0x71tx-3bun0x71tx.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\lqn00nqvq1-{0}-57i0u2mj4a-57i0u2mj4a.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\0u7kaw7qww-{0}-6l7eq68hvo-6l7eq68hvo.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\yzv78y7ufm-{0}-k77qcjgko6-k77qcjgko6.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\h7glz33v2z-{0}-1ff6pbdrk1-1ff6pbdrk1.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\h6gv4gu2n0-{0}-60k8738q4o-60k8738q4o.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\55v02j13tk-{0}-tjcbl6mk1g-tjcbl6mk1g.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\oiw1kjci3j-{0}-lfpr6x7jeo-lfpr6x7jeo.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\2316wsk8v6-{0}-uolh8yfloh-uolh8yfloh.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\gze0tn3aez-{0}-lo0zg2sgh1-lo0zg2sgh1.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\61vjv09bvq-{0}-ctt0bfz1w1-ctt0bfz1w1.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ee2zjz3vej-{0}-h2o58nhzl7-h2o58nhzl7.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\hbdb9jcni5-{0}-lpss4lbx5a-lpss4lbx5a.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\6w1qefscfv-{0}-ktchm9ayt0-ktchm9ayt0.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\rrgwihzao3-{0}-9ias62304g-9ias62304g.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\tzhc85gw6q-{0}-c5rt4oww0x-c5rt4oww0x.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\rthshwwip0-{0}-lqxuq6vqzr-lqxuq6vqzr.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ahw1pp9wu6-{0}-6nz2gmhv5l-6nz2gmhv5l.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\8fn0mcwwlb-{0}-hxog6fcyr4-hxog6fcyr4.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\q25gifngri-{0}-lm8dp4lv0w-lm8dp4lv0w.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\s0yns26q27-{0}-jur1xxgpnu-jur1xxgpnu.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\7q1m5dweku-{0}-i60gq3b471-i60gq3b471.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\8n4mfeirnl-{0}-rcmvdw2b9m-rcmvdw2b9m.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\33ycrlnoui-{0}-1u323rh1ss-1u323rh1ss.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ixb8bajnmb-{0}-nns4ip7vt3-nns4ip7vt3.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\vcftvp8mlo-{0}-1bfu7gjct0-1bfu7gjct0.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ko1qncdto2-{0}-omj9vwjuea-omj9vwjuea.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\9utwsw32rp-{0}-y8ce60799y-y8ce60799y.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\6cabtpvgkc-{0}-92z9bhr1g6-92z9bhr1g6.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\81hx1dsu23-{0}-maem8tz1y1-maem8tz1y1.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\qkzqce6gkx-{0}-w8wzccaa9a-w8wzccaa9a.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\smojkykpqy-{0}-1np5r113la-1np5r113la.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\1857jtq5mf-{0}-j23cl28jww-j23cl28jww.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\4g8stn6gqp-{0}-b864n505hv-b864n505hv.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\l5ugs1wy0c-{0}-7nbho4q2kw-7nbho4q2kw.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\hauxeqq4p9-{0}-5waifojbdh-5waifojbdh.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\w86t3s0wu0-{0}-liga2smdmf-liga2smdmf.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\07oiuzcloh-{0}-aylx67k3ya-aylx67k3ya.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\1ej495ej0n-{0}-zrqg1ly84r-zrqg1ly84r.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\silgitkseq-{0}-jziz642yxc-jziz642yxc.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\89i9ju6eyr-{0}-9knvgyrlra-9knvgyrlra.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\1by013n2o8-{0}-ejo39qf9tf-ejo39qf9tf.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ed0co3zdm1-{0}-w19p9kp8sw-w19p9kp8sw.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\sgbk16cs08-{0}-g0v67f5s2t-g0v67f5s2t.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\4n321k1vnc-{0}-nv5794wazo-nv5794wazo.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\3fpx3p0fqj-{0}-clpogu5vne-clpogu5vne.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\30bgizzezz-{0}-yu1hlk89jp-yu1hlk89jp.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\qf7asyaaig-{0}-a6xvyji765-a6xvyji765.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\hi3oll2dv8-{0}-b5hww0ggbw-b5hww0ggbw.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\4f7fe1gi45-{0}-x6xgesmf00-x6xgesmf00.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\zsm59wbzsd-{0}-q5l3le4q4w-q5l3le4q4w.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\b265142s9r-{0}-bc96r9llyp-bc96r9llyp.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\v3va2r1nvg-{0}-nyn0uaethe-nyn0uaethe.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\4rg35og6dg-{0}-cst3vdzi8i-cst3vdzi8i.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\eseinbzh7g-{0}-yr3uq4tf51-yr3uq4tf51.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\r88rr9xqot-{0}-owj5rgtlkz-owj5rgtlkz.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\lhz7huctm1-{0}-4jz0w2b6yn-4jz0w2b6yn.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\b8h2j9h10d-{0}-j11y1djvar-j11y1djvar.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\gb64o3ope7-{0}-c1asqijumw-c1asqijumw.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\932vl6m22e-{0}-vsxm3gpaf6-vsxm3gpaf6.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\vzf8wkwph9-{0}-4w7mwkm63y-4w7mwkm63y.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\cqr2uw9393-{0}-g0116wkmhc-g0116wkmhc.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\hokn7s3vo7-{0}-04uw5mhrac-04uw5mhrac.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\n33uenyiu6-{0}-fdxkfe2l6q-fdxkfe2l6q.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\gqbcqou5jd-{0}-bhlzm56g6a-bhlzm56g6a.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\g6vyvvyak8-{0}-6roh6mmt2o-6roh6mmt2o.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\65d3r5mme1-{0}-jcey8y1gqq-jcey8y1gqq.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\bd72uazu22-{0}-4w2zdmsbpl-4w2zdmsbpl.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\bujqzuy02m-{0}-h7usffn2vc-h7usffn2vc.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\tc5udl1966-{0}-pmh8d94hnh-pmh8d94hnh.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\guj8knnlre-{0}-055odzan2o-055odzan2o.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\sm37u6d030-{0}-6148y5irp3-6148y5irp3.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ukwus4qr9y-{0}-x8vt2qtebv-x8vt2qtebv.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ayjd8bn35v-{0}-syuls632uh-syuls632uh.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\h8dw9ngj7x-{0}-77g1evjc2i-77g1evjc2i.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\c828zb3bf4-{0}-h1geeroize-h1geeroize.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\vuyi79iif4-{0}-xfhqjj3f7r-xfhqjj3f7r.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\vst4ipgp68-{0}-q94mwqk4d0-q94mwqk4d0.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\i9lzdq210i-{0}-osz6sswz4k-osz6sswz4k.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\t6fjqz3c03-{0}-r6spmo8cjm-r6spmo8cjm.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\r7cf4eo8gf-{0}-ls1gpx4gx8-ls1gpx4gx8.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\p9c0pj12ed-{0}-17pujapfcp-17pujapfcp.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\trx6hglvmy-{0}-xv2j6wyybd-xv2j6wyybd.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\gbhm4vxfw1-{0}-0w0am2dyor-0w0am2dyor.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\xr84wu7fzg-{0}-xrtvwltezz-xrtvwltezz.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ytwv9yf68h-{0}-2aq31ju8tf-2aq31ju8tf.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\9rm6j6kjwz-{0}-ldz1us87uw-ldz1us87uw.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\5n906ft4tg-{0}-ev1lyke8mn-ev1lyke8mn.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\x20tc2i4wr-{0}-9uc2rdkn95-9uc2rdkn95.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\2l9ur21p50-{0}-prrm2iit0b-prrm2iit0b.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\8avozpb6fq-{0}-aonkeqtd5m-aonkeqtd5m.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\gqh6s1zj3l-{0}-lu7m4wdamr-lu7m4wdamr.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\qeywvn471g-{0}-ie3haj9si3-ie3haj9si3.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\azv8xuf4jd-{0}-qoz31okhpd-qoz31okhpd.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\hh70ejtnr3-{0}-2ym9zzhula-2ym9zzhula.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\17m9cyoh8q-{0}-1mhglnqr4f-1mhglnqr4f.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\3fb3r2zemw-{0}-x2955abxjv-x2955abxjv.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\f32m2ntsfu-{0}-51zvsgtj4r-51zvsgtj4r.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\hh5v5d1f47-{0}-v4avpatnse-v4avpatnse.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\fvykkpxmfw-{0}-or1ianguiv-or1ianguiv.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\51o33jzw8y-{0}-1g8oohfvfb-1g8oohfvfb.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\pnbfg3rpst-{0}-rrp2yes3yx-rrp2yes3yx.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\672595468z-{0}-smyme69y8l-smyme69y8l.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\z18dksmclg-{0}-le7qn1ks8w-le7qn1ks8w.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\7ta0m4pwsx-{0}-1psedzxyvy-1psedzxyvy.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\8n7b5mqzn0-{0}-oxf1d46092-oxf1d46092.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ient2ewazg-{0}-sx4ujvhc95-sx4ujvhc95.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\x3wwkat3kx-{0}-rfj7vqryno-rfj7vqryno.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\7xp8dy2o6d-{0}-ic7sde8ea1-ic7sde8ea1.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\e7ab4vtrb6-{0}-u1zzzf26r7-u1zzzf26r7.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\x3yanxtywl-{0}-tbnmz6dco5-tbnmz6dco5.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\h9fu3z1lsn-{0}-m9gidf39o9-m9gidf39o9.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ofylutbazi-{0}-qgxvj8x38a-qgxvj8x38a.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ceyvguia1d-{0}-x2ey77ab0i-x2ey77ab0i.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\nhqjb918vx-{0}-uetj6j53ri-uetj6j53ri.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\dk98vmeusq-{0}-2ulas40tya-2ulas40tya.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\euwnm2ue0w-{0}-mjhdnqnz2x-mjhdnqnz2x.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\lx7sf545cy-{0}-g38rxinb1z-g38rxinb1z.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\gwfcmc552k-{0}-kuxlz4b4nd-kuxlz4b4nd.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ca0pfr7e99-{0}-7a3xe5oeqv-7a3xe5oeqv.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\rrb4tozgu2-{0}-7q1jgl0y0v-7q1jgl0y0v.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\jpa6ygpw2a-{0}-arvflyfnzs-arvflyfnzs.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\p6t5mdknbn-{0}-9sxpojx4it-9sxpojx4it.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\jwlnlxmm2l-{0}-lw40dzkqqi-lw40dzkqqi.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\lkwa0dzns8-{0}-4pgst20knc-4pgst20knc.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\y40c3ug8eo-{0}-ooo3j1zg9r-ooo3j1zg9r.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\5l4avas9u2-{0}-8ju3i60fix-8ju3i60fix.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\16b72tugn9-{0}-fu6bet6x4v-fu6bet6x4v.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\scqei7ymxe-{0}-ds069kwhb2-ds069kwhb2.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\upodh3v81d-{0}-o1xwt9t2ea-o1xwt9t2ea.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\tdwre8on4w-{0}-vzhyg2m3i4-vzhyg2m3i4.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\og4uq0g8qp-{0}-cd54x72nqx-cd54x72nqx.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\pdj2oswtlu-{0}-2ak1521il7-2ak1521il7.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\kq6gjb7pw0-{0}-5nmdlpipj2-5nmdlpipj2.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\kuuywh7mhh-{0}-z1ywsx88v6-z1ywsx88v6.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\kaww9g5cwt-{0}-ygsf4wq2w1-ygsf4wq2w1.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\0wtdexl0yn-{0}-hfik73shoh-hfik73shoh.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\inwdgkx1qz-{0}-kj6qnghod7-kj6qnghod7.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\88220okk0s-{0}-kjvumbgzkg-kjvumbgzkg.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\hw3gaee93r-{0}-i2hgl90hiw-i2hgl90hiw.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\yqbtws6c1f-{0}-ndaa1pdk4b-ndaa1pdk4b.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\rncr8vdl6u-{0}-c0911rtwet-c0911rtwet.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\d2dwovbbd2-{0}-gefee4kvks-gefee4kvks.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\qsi8n6azx5-{0}-ev2q2ymf6a-ev2q2ymf6a.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\32f5a1so9h-{0}-gzv7p0oxrt-gzv7p0oxrt.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\6ppguyvbyg-{0}-zag4u9vlvj-zag4u9vlvj.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\rsgxqsehts-{0}-rwm3urey0t-rwm3urey0t.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\d8q2guvw5f-{0}-stweb8hy20-stweb8hy20.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\g75oh5oitq-{0}-i2hgl90hiw-i2hgl90hiw.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\xac10t1agt-{0}-x2ikfdq57u-x2ikfdq57u.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\y9tt5ol0dq-{0}-c0911rtwet-c0911rtwet.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\cx8rkastyy-{0}-cyi1x99uwh-cyi1x99uwh.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\8esruvywdi-{0}-jbvisn2iv1-jbvisn2iv1.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\wu1sfqx20z-{0}-k8q04powl9-k8q04powl9.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\azexvw1p89-{0}-vv3x68qxcv-vv3x68qxcv.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\wgil89aun4-{0}-i8uxjq9ypu-i8uxjq9ypu.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\2lsuf2cnho-{0}-gyzayn9k49-gyzayn9k49.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ey06spntma-{0}-7ptoi7yob8-7ptoi7yob8.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\krdco03bwf-{0}-9t1v4ivwlr-9t1v4ivwlr.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\9ldebi3g9f-{0}-du1eunzuz7-du1eunzuz7.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\j5y0fgm08z-{0}-5oz1qkihmy-5oz1qkihmy.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\479af51x5a-{0}-w7w0lwybe3-w7w0lwybe3.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\xtr4i2tiyy-{0}-r9insv7cyb-r9insv7cyb.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\8l5pp5gd6h-{0}-fvlpci63c8-fvlpci63c8.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\bm4zxcfx6a-{0}-4z3zb4feri-4z3zb4feri.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\m82cqcgw9q-{0}-kdvckvdl0s-kdvckvdl0s.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\4wdoc7ptu4-{0}-d238cgsanl-d238cgsanl.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\nzfvtp9k3f-{0}-i8uxjq9ypu-i8uxjq9ypu.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ps9u9bdebh-{0}-grdie5v0g1-grdie5v0g1.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\uv2bb8q81x-{0}-7ptoi7yob8-7ptoi7yob8.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\nicxxduzpd-{0}-xfli8j9nd0-xfli8j9nd0.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\m2mg7y64bx-{0}-13q2acvnbp-13q2acvnbp.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\263jwxwl4y-{0}-whjmslv45d-whjmslv45d.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ajh8mie9kq-{0}-7sbppctva2-7sbppctva2.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\wvn74uwwrz-{0}-xsevh2111i-xsevh2111i.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\tc5v2oy5a9-{0}-fvlpci63c8-fvlpci63c8.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\uhqa1jlmcn-{0}-0m8a5wjaa7-0m8a5wjaa7.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\1p2rfppjsy-{0}-kdvckvdl0s-kdvckvdl0s.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\4k4z5crheh-{0}-vv3x68qxcv-vv3x68qxcv.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\4z4vra1c0k-{0}-i8uxjq9ypu-i8uxjq9ypu.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\kir79s07rq-{0}-rsrywf16ij-rsrywf16ij.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\ci016mc6jy-{0}-7ptoi7yob8-7ptoi7yob8.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\lt79nrbea1-{0}-qmufek2ovh-qmufek2ovh.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\aydmry90xr-{0}-du1eunzuz7-du1eunzuz7.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\fkvr752eil-{0}-p0ntvco9gh-p0ntvco9gh.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\v00zudqify-{0}-lvrsyn9q52-lvrsyn9q52.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\5byxg40gfb-{0}-310cw1wcui-310cw1wcui.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\lz6rfdhaj5-{0}-fvlpci63c8-fvlpci63c8.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\e2oxdic93z-{0}-mbe3mpjfdr-mbe3mpjfdr.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\s9a6h7my7w-{0}-kdvckvdl0s-kdvckvdl0s.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\v1hyxvf8ew-{0}-d238cgsanl-d238cgsanl.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\g4gixzlje2-{0}-i8uxjq9ypu-i8uxjq9ypu.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\8w3i9tek3b-{0}-q6cxgk4169-q6cxgk4169.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\8h3el4zmfy-{0}-7ptoi7yob8-7ptoi7yob8.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\oqvg90rc1a-{0}-rc4gk7aj5m-rc4gk7aj5m.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\g5flzwf552-{0}-13q2acvnbp-13q2acvnbp.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\fu002hkzfb-{0}-v5nxwj5hn1-v5nxwj5hn1.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\cwjimblz60-{0}-29mv7s79tb-29mv7s79tb.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\24oa5e2nf4-{0}-32d226yawz-32d226yawz.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\1jm5stzk6d-{0}-fvlpci63c8-fvlpci63c8.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\fhrkmsob30-{0}-19rv3hjv3m-19rv3hjv3m.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\3xelm5vimd-{0}-kdvckvdl0s-kdvckvdl0s.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\bszdftf63o-{0}-zafbdq5ugl-zafbdq5ugl.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\y03z1xa2jz-{0}-q6xhuvnm9d-q6xhuvnm9d.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\syyqbe6fgz-{0}-xsjsbo1p2j-xsjsbo1p2j.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\xia2sq1azy-{0}-biu5b5iuog-biu5b5iuog.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\3csx4l85fq-{0}-m0ksaommmi-m0ksaommmi.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\iv7hl8t1ek-{0}-z1dxidpcmm-z1dxidpcmm.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\compressed\xxv0i3cgje-{0}-z1dxidpcmm-z1dxidpcmm.gz
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\staticwebassets.build.json
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\staticwebassets.development.json
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\swae.build.ex.cache
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\MOM.dll
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\refint\MOM.dll
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\MOM.pdb
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\MOM.genruntimeconfig.cache
+D:\6th sem Btech\.NET\Project\MOM\MOM\obj\Debug\net10.0\ref\MOM.dll
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\bin\Debug\net10.0\appsettings.Development.json
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\bin\Debug\net10.0\appsettings.json
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\bin\Debug\net10.0\MOM.staticwebassets.endpoints.json
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\bin\Debug\net10.0\MOM.staticwebassets.runtime.json
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\bin\Debug\net10.0\MOM.exe
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\bin\Debug\net10.0\MOM.deps.json
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\bin\Debug\net10.0\MOM.runtimeconfig.json
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\bin\Debug\net10.0\MOM.dll
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\bin\Debug\net10.0\MOM.pdb
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\MOM.GeneratedMSBuildEditorConfig.editorconfig
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\MOM.AssemblyInfoInputs.cache
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\MOM.AssemblyInfo.cs
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\MOM.csproj.CoreCompileInputs.cache
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\MOM.MvcApplicationPartsAssemblyInfo.cache
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\MOM.RazorAssemblyInfo.cache
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\MOM.RazorAssemblyInfo.cs
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\MOM.sourcelink.json
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\scopedcss\bundle\MOM.styles.css
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\scopedcss\projectbundle\MOM.bundle.scp.css
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ebg96rvb19-{0}-1btxpmx81r-1btxpmx81r.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\bs29xfjatu-{0}-8q78rmbpvf-8q78rmbpvf.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ru3dclc4zh-{0}-ive1fon2cn-ive1fon2cn.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\hzhmyzy93d-{0}-desdzcnoj1-desdzcnoj1.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\csa1m2bdgx-{0}-dnf7dhsljn-dnf7dhsljn.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\f2naxgyorq-{0}-hjm2tnjnhn-hjm2tnjnhn.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\p01ju0xziy-{0}-xu6geec8od-xu6geec8od.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\z6h0l8vo4l-{0}-mxneg49f1y-mxneg49f1y.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\sv3r3zaati-{0}-7bfv779k36-7bfv779k36.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\cgxle01m31-{0}-jwa1bmm0tt-jwa1bmm0tt.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\0nd249isil-{0}-soqi5c11ed-soqi5c11ed.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\aa5g84h272-{0}-macq4x42jj-macq4x42jj.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\g2fmcikfko-{0}-bxiymeek5l-bxiymeek5l.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\b8xd8y5o4h-{0}-33x3d0sxjr-33x3d0sxjr.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\53ftl4aseo-{0}-kpcjzrmtz3-kpcjzrmtz3.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\4yka040o21-{0}-qmxcom18xw-qmxcom18xw.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\75k265wvdd-{0}-6g9bmn0qbn-6g9bmn0qbn.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ydkncqj03o-{0}-wrw15yqr9v-wrw15yqr9v.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\x1basa1xxu-{0}-oblighs122-oblighs122.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\qq1j7wrbn5-{0}-ciu8nsl1as-ciu8nsl1as.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\8wwzj9ic6n-{0}-6b164h0wwb-6b164h0wwb.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\5gcl67e0gr-{0}-muulo9413e-muulo9413e.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\0ed5f2vk0r-{0}-5aafp9r8xd-5aafp9r8xd.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\7cv989o2rr-{0}-grg3ncm905-grg3ncm905.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\c4wthqmxf2-{0}-nm2dbeqsgx-nm2dbeqsgx.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\03n8cqjdlo-{0}-d5tf6u1a9n-d5tf6u1a9n.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\rmd4l4t9b5-{0}-aqhx9m0mdo-aqhx9m0mdo.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ydrxpyukg7-{0}-yhtq6le8k4-yhtq6le8k4.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\c2eq4mj80q-{0}-cu2y07ff4g-cu2y07ff4g.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\bn8xqqimhe-{0}-7c39kfhktm-7c39kfhktm.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\3s7v1tdr5b-{0}-42olzl9vyj-42olzl9vyj.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\9hsuunzb9g-{0}-bksbu3h6ky-bksbu3h6ky.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\a3fjqlwafv-{0}-23rle9p4ts-23rle9p4ts.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\bhvan4b93b-{0}-0s737lq75i-0s737lq75i.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\71axfjmefw-{0}-e1f1taxdyt-e1f1taxdyt.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\vlck5od7d7-{0}-4ozvc5mflj-4ozvc5mflj.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\uz7ywqj45n-{0}-s3m4vvi4w3-s3m4vvi4w3.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\obrkjn7d95-{0}-m9v95kxhco-m9v95kxhco.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\emsgb9rjxv-{0}-km09paj2x1-km09paj2x1.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\cx2uqvfiwk-{0}-garerei2dg-garerei2dg.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ad6olwuju6-{0}-3nrkdr1149-3nrkdr1149.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ywjpmwccli-{0}-ax2y67r1mw-ax2y67r1mw.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\88rckt1nme-{0}-78n5mxg75s-78n5mxg75s.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\55hddy2ezd-{0}-oht9row9vi-oht9row9vi.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\1suei7l0wd-{0}-pllamxfz1g-pllamxfz1g.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\uq84odn3tn-{0}-44kqqadgr5-44kqqadgr5.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\5nr6kqenb6-{0}-u0e5tkdb0o-u0e5tkdb0o.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\cj22u9565z-{0}-b8wul77q0p-b8wul77q0p.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\0ge9tn0v6i-{0}-6i9jof1t65-6i9jof1t65.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\snm3iaxjlc-{0}-swfaw2f6v8-swfaw2f6v8.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\2gpc2ljn5x-{0}-ygmqaffb7m-ygmqaffb7m.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\93dxphfc2w-{0}-6y1w587qeu-6y1w587qeu.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\hnm55vw8xr-{0}-qdd0ofy7yn-qdd0ofy7yn.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\jxvd5of0ds-{0}-ho0d1k5s6r-ho0d1k5s6r.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\gmc93n5o0m-{0}-4udlh72t27-4udlh72t27.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\vov3yo3xb0-{0}-26f9b7qkas-26f9b7qkas.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ze7iviu0xk-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\syhp24s8o9-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\uos113jp9r-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\sa80mqbfiy-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\r6xsz091js-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\muj0cbjcxq-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\hekmcauh3h-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\a14isvk5fo-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\vi3mbofuyl-{0}-ub07r2b239-ub07r2b239.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\rblmekigug-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\za0i3kqyhf-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\jj17xy0ppa-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\3vo7iojdtg-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\0lzj16ldly-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\0n0ymguddy-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\invewfvyyz-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\p2v3cxyrtl-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\sl3b78apvj-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\2nz2rin9t8-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\cvaupfu82r-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\stgk7xib8b-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\iicx2kdlpr-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\1du65ycvpu-{0}-06098lyss8-06098lyss8.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\p5qgjgmg0y-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\b4i1hhoqc9-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\0o399k66dt-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\dwciv0wbjc-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\gahbsgpluu-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\3r4lbeoub7-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\02uatsgluz-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\bsdnshjuln-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\cxgot0kuxt-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\bmzebg4w4z-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\gy1bmp6hh1-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\gto01e28id-{0}-493y06b0oq-493y06b0oq.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\zgpvp9oxrk-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\63tk3psudh-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ce8ugv6n64-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\v8cxqn6wdq-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\k7hyiki53d-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\c0ju0vwjic-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\rdekrh8jva-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\hc91mv42s9-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\x0dx6cmqdt-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\0mhruio1pl-{0}-l1e4ka8ihh-l1e4ka8ihh.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\h0axmq0ph1-{0}-fiys9o3a1r-fiys9o3a1r.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\j2qntm1lyp-{0}-q9wpiwz2yt-q9wpiwz2yt.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\uofwc3x8h0-{0}-26dpz2j6td-26dpz2j6td.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\us6zxyf4i8-{0}-d155qmw4en-d155qmw4en.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ztb906mq0y-{0}-3syr3i6nkq-3syr3i6nkq.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\u5ir58smzx-{0}-xe8w7kdjf1-xe8w7kdjf1.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\bw2h227m74-{0}-ia277sb9mq-ia277sb9mq.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\09bdlgtb8n-{0}-6rc4yphg3u-6rc4yphg3u.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\gkr57pd6z8-{0}-gus50xiow7-gus50xiow7.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\0j82ei3157-{0}-byfxa2q433-byfxa2q433.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\nczmrzll9p-{0}-dub3jmfsej-dub3jmfsej.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\gj137bp08o-{0}-793wl5mjvj-793wl5mjvj.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\mvsvz1w4rx-{0}-g0o4588csz-g0o4588csz.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\57nasstpvg-{0}-npai89qr2g-npai89qr2g.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\zjvyv65s7v-{0}-p7rq9v56be-p7rq9v56be.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\hsoqcj6knt-{0}-hoz3n3fble-hoz3n3fble.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\wwl0stqcfy-{0}-q5bu31jsre-q5bu31jsre.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\oxi4b5lua3-{0}-6khq6orp26-6khq6orp26.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\xpfydet9ys-{0}-op2htdhwmk-op2htdhwmk.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\di7xcvxqfl-{0}-5npb2eflvz-5npb2eflvz.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\b5r6aakv6m-{0}-w176c2voxc-w176c2voxc.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\vpmkxo5hxz-{0}-w176c2voxc-w176c2voxc.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\v8bnjuyq2k-{0}-amtrfovbvr-amtrfovbvr.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\z22r8dpp99-{0}-iwrw2mob84-iwrw2mob84.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\xbph3xjun0-{0}-9dpxm548qz-9dpxm548qz.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\yheq0d5tu9-{0}-hvaeszwkne-hvaeszwkne.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\3oqhigl8v5-{0}-kx3cwpk1ir-kx3cwpk1ir.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\klj9o6ur3y-{0}-fvu7mpv3tu-fvu7mpv3tu.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\qn5t8d275o-{0}-5yr1v78l1b-5yr1v78l1b.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\h3fdu1s649-{0}-0kqpqjwhch-0kqpqjwhch.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\cqe2yw0fee-{0}-60cly14dx9-60cly14dx9.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\q6xi64vssf-{0}-7tc8l4n187-7tc8l4n187.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ie8uzcf4qx-{0}-8nme53eake-8nme53eake.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\n67zp89ffi-{0}-4u5wbjocjp-4u5wbjocjp.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\wd29pvwsjp-{0}-0avqq5jqjq-0avqq5jqjq.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\3c5imgu649-{0}-rz1207cl6p-rz1207cl6p.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\wttjknkk4y-{0}-z4np57r40p-z4np57r40p.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\994rkbwku2-{0}-zdybs0gz2x-zdybs0gz2x.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\1w3hxwk72k-{0}-qtng922eca-qtng922eca.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\rzwcrqhh67-{0}-d5fhj7x1da-d5fhj7x1da.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\fr3wwlw678-{0}-04ouavtqae-04ouavtqae.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\q0e5h3hnur-{0}-etzs2n9rmc-etzs2n9rmc.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\gd5yzdrj6z-{0}-qr24nch3d6-qr24nch3d6.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\hlq7905zmh-{0}-4ci4rvdc12-4ci4rvdc12.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\7rt7qh3zao-{0}-lpl8tratio-lpl8tratio.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\wnadejspng-{0}-ypojrgjh6b-ypojrgjh6b.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\av6ij613t5-{0}-4ci4rvdc12-4ci4rvdc12.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\3jl09tcyj1-{0}-jkpbbuxutj-jkpbbuxutj.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\1uceoxm7jj-{0}-4nmkrojrvh-4nmkrojrvh.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\4yc7gcvvk4-{0}-2uz50l53ux-2uz50l53ux.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\uo9q0ac1qo-{0}-l9b6kbh2qk-l9b6kbh2qk.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\9gxdcwemjp-{0}-5asm2znyvh-5asm2znyvh.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\d8y9zphlcd-{0}-7v10ce6pz0-7v10ce6pz0.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\mgvov4738q-{0}-w1hifj9h6x-w1hifj9h6x.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\d6h0majzwz-{0}-2a5arjvktv-2a5arjvktv.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\3vvl6nus0z-{0}-gv9pi29j6k-gv9pi29j6k.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\clkjtgxndy-{0}-z4z4oqd1dn-z4z4oqd1dn.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\8ldmv2rrhb-{0}-f0tc703sj7-f0tc703sj7.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\5tabh207fv-{0}-qi3mvvbyab-qi3mvvbyab.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\daopphopt6-{0}-dksj989yc3-dksj989yc3.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\mg6fujsjrm-{0}-3ctmmvxtq3-3ctmmvxtq3.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\nzzw4mcgta-{0}-vm8vd1igla-vm8vd1igla.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\zz625gfi57-{0}-3bun0x71tx-3bun0x71tx.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\lqn00nqvq1-{0}-57i0u2mj4a-57i0u2mj4a.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\0u7kaw7qww-{0}-6l7eq68hvo-6l7eq68hvo.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\yzv78y7ufm-{0}-k77qcjgko6-k77qcjgko6.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\h7glz33v2z-{0}-1ff6pbdrk1-1ff6pbdrk1.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\h6gv4gu2n0-{0}-60k8738q4o-60k8738q4o.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\55v02j13tk-{0}-tjcbl6mk1g-tjcbl6mk1g.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\oiw1kjci3j-{0}-lfpr6x7jeo-lfpr6x7jeo.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\2316wsk8v6-{0}-uolh8yfloh-uolh8yfloh.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\gze0tn3aez-{0}-lo0zg2sgh1-lo0zg2sgh1.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\61vjv09bvq-{0}-ctt0bfz1w1-ctt0bfz1w1.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ee2zjz3vej-{0}-h2o58nhzl7-h2o58nhzl7.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\hbdb9jcni5-{0}-lpss4lbx5a-lpss4lbx5a.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\6w1qefscfv-{0}-ktchm9ayt0-ktchm9ayt0.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\rrgwihzao3-{0}-9ias62304g-9ias62304g.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\tzhc85gw6q-{0}-c5rt4oww0x-c5rt4oww0x.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\rthshwwip0-{0}-lqxuq6vqzr-lqxuq6vqzr.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ahw1pp9wu6-{0}-6nz2gmhv5l-6nz2gmhv5l.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\8fn0mcwwlb-{0}-hxog6fcyr4-hxog6fcyr4.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\q25gifngri-{0}-lm8dp4lv0w-lm8dp4lv0w.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\s0yns26q27-{0}-jur1xxgpnu-jur1xxgpnu.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\7q1m5dweku-{0}-i60gq3b471-i60gq3b471.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\8n4mfeirnl-{0}-rcmvdw2b9m-rcmvdw2b9m.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\33ycrlnoui-{0}-1u323rh1ss-1u323rh1ss.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ixb8bajnmb-{0}-nns4ip7vt3-nns4ip7vt3.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\vcftvp8mlo-{0}-1bfu7gjct0-1bfu7gjct0.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ko1qncdto2-{0}-omj9vwjuea-omj9vwjuea.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\9utwsw32rp-{0}-y8ce60799y-y8ce60799y.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\6cabtpvgkc-{0}-92z9bhr1g6-92z9bhr1g6.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\81hx1dsu23-{0}-maem8tz1y1-maem8tz1y1.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\qkzqce6gkx-{0}-w8wzccaa9a-w8wzccaa9a.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\smojkykpqy-{0}-1np5r113la-1np5r113la.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\1857jtq5mf-{0}-j23cl28jww-j23cl28jww.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\4g8stn6gqp-{0}-b864n505hv-b864n505hv.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\l5ugs1wy0c-{0}-7nbho4q2kw-7nbho4q2kw.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\hauxeqq4p9-{0}-5waifojbdh-5waifojbdh.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\w86t3s0wu0-{0}-liga2smdmf-liga2smdmf.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\07oiuzcloh-{0}-aylx67k3ya-aylx67k3ya.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\1ej495ej0n-{0}-zrqg1ly84r-zrqg1ly84r.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\silgitkseq-{0}-jziz642yxc-jziz642yxc.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\89i9ju6eyr-{0}-9knvgyrlra-9knvgyrlra.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\1by013n2o8-{0}-ejo39qf9tf-ejo39qf9tf.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ed0co3zdm1-{0}-w19p9kp8sw-w19p9kp8sw.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\sgbk16cs08-{0}-g0v67f5s2t-g0v67f5s2t.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\4n321k1vnc-{0}-nv5794wazo-nv5794wazo.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\3fpx3p0fqj-{0}-clpogu5vne-clpogu5vne.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\30bgizzezz-{0}-yu1hlk89jp-yu1hlk89jp.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\qf7asyaaig-{0}-a6xvyji765-a6xvyji765.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\hi3oll2dv8-{0}-b5hww0ggbw-b5hww0ggbw.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\4f7fe1gi45-{0}-x6xgesmf00-x6xgesmf00.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\zsm59wbzsd-{0}-q5l3le4q4w-q5l3le4q4w.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\b265142s9r-{0}-bc96r9llyp-bc96r9llyp.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\v3va2r1nvg-{0}-nyn0uaethe-nyn0uaethe.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\4rg35og6dg-{0}-cst3vdzi8i-cst3vdzi8i.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\eseinbzh7g-{0}-yr3uq4tf51-yr3uq4tf51.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\r88rr9xqot-{0}-owj5rgtlkz-owj5rgtlkz.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\lhz7huctm1-{0}-4jz0w2b6yn-4jz0w2b6yn.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\b8h2j9h10d-{0}-j11y1djvar-j11y1djvar.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\gb64o3ope7-{0}-c1asqijumw-c1asqijumw.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\932vl6m22e-{0}-vsxm3gpaf6-vsxm3gpaf6.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\vzf8wkwph9-{0}-4w7mwkm63y-4w7mwkm63y.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\cqr2uw9393-{0}-g0116wkmhc-g0116wkmhc.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\hokn7s3vo7-{0}-04uw5mhrac-04uw5mhrac.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\n33uenyiu6-{0}-fdxkfe2l6q-fdxkfe2l6q.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\gqbcqou5jd-{0}-bhlzm56g6a-bhlzm56g6a.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\g6vyvvyak8-{0}-6roh6mmt2o-6roh6mmt2o.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\65d3r5mme1-{0}-jcey8y1gqq-jcey8y1gqq.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\bd72uazu22-{0}-4w2zdmsbpl-4w2zdmsbpl.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\bujqzuy02m-{0}-h7usffn2vc-h7usffn2vc.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\tc5udl1966-{0}-pmh8d94hnh-pmh8d94hnh.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\guj8knnlre-{0}-055odzan2o-055odzan2o.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\sm37u6d030-{0}-6148y5irp3-6148y5irp3.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ukwus4qr9y-{0}-x8vt2qtebv-x8vt2qtebv.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ayjd8bn35v-{0}-syuls632uh-syuls632uh.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\h8dw9ngj7x-{0}-77g1evjc2i-77g1evjc2i.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\c828zb3bf4-{0}-h1geeroize-h1geeroize.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\vuyi79iif4-{0}-xfhqjj3f7r-xfhqjj3f7r.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\vst4ipgp68-{0}-q94mwqk4d0-q94mwqk4d0.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\i9lzdq210i-{0}-osz6sswz4k-osz6sswz4k.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\t6fjqz3c03-{0}-r6spmo8cjm-r6spmo8cjm.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\r7cf4eo8gf-{0}-ls1gpx4gx8-ls1gpx4gx8.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\p9c0pj12ed-{0}-17pujapfcp-17pujapfcp.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\trx6hglvmy-{0}-xv2j6wyybd-xv2j6wyybd.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\gbhm4vxfw1-{0}-0w0am2dyor-0w0am2dyor.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\xr84wu7fzg-{0}-xrtvwltezz-xrtvwltezz.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ytwv9yf68h-{0}-2aq31ju8tf-2aq31ju8tf.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\9rm6j6kjwz-{0}-ldz1us87uw-ldz1us87uw.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\5n906ft4tg-{0}-ev1lyke8mn-ev1lyke8mn.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\x20tc2i4wr-{0}-9uc2rdkn95-9uc2rdkn95.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\2l9ur21p50-{0}-prrm2iit0b-prrm2iit0b.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\8avozpb6fq-{0}-aonkeqtd5m-aonkeqtd5m.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\gqh6s1zj3l-{0}-lu7m4wdamr-lu7m4wdamr.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\qeywvn471g-{0}-ie3haj9si3-ie3haj9si3.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\azv8xuf4jd-{0}-qoz31okhpd-qoz31okhpd.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\hh70ejtnr3-{0}-2ym9zzhula-2ym9zzhula.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\17m9cyoh8q-{0}-1mhglnqr4f-1mhglnqr4f.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\3fb3r2zemw-{0}-x2955abxjv-x2955abxjv.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\f32m2ntsfu-{0}-51zvsgtj4r-51zvsgtj4r.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\hh5v5d1f47-{0}-v4avpatnse-v4avpatnse.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\fvykkpxmfw-{0}-or1ianguiv-or1ianguiv.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\51o33jzw8y-{0}-1g8oohfvfb-1g8oohfvfb.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\pnbfg3rpst-{0}-rrp2yes3yx-rrp2yes3yx.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\672595468z-{0}-smyme69y8l-smyme69y8l.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\z18dksmclg-{0}-le7qn1ks8w-le7qn1ks8w.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\7ta0m4pwsx-{0}-1psedzxyvy-1psedzxyvy.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\8n7b5mqzn0-{0}-oxf1d46092-oxf1d46092.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ient2ewazg-{0}-sx4ujvhc95-sx4ujvhc95.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\x3wwkat3kx-{0}-rfj7vqryno-rfj7vqryno.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\7xp8dy2o6d-{0}-ic7sde8ea1-ic7sde8ea1.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\e7ab4vtrb6-{0}-u1zzzf26r7-u1zzzf26r7.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\x3yanxtywl-{0}-tbnmz6dco5-tbnmz6dco5.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\h9fu3z1lsn-{0}-m9gidf39o9-m9gidf39o9.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ofylutbazi-{0}-qgxvj8x38a-qgxvj8x38a.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ceyvguia1d-{0}-x2ey77ab0i-x2ey77ab0i.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\nhqjb918vx-{0}-uetj6j53ri-uetj6j53ri.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\dk98vmeusq-{0}-2ulas40tya-2ulas40tya.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\euwnm2ue0w-{0}-mjhdnqnz2x-mjhdnqnz2x.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\lx7sf545cy-{0}-g38rxinb1z-g38rxinb1z.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\gwfcmc552k-{0}-kuxlz4b4nd-kuxlz4b4nd.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ca0pfr7e99-{0}-7a3xe5oeqv-7a3xe5oeqv.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\rrb4tozgu2-{0}-7q1jgl0y0v-7q1jgl0y0v.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\jpa6ygpw2a-{0}-arvflyfnzs-arvflyfnzs.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\p6t5mdknbn-{0}-9sxpojx4it-9sxpojx4it.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\jwlnlxmm2l-{0}-lw40dzkqqi-lw40dzkqqi.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\lkwa0dzns8-{0}-4pgst20knc-4pgst20knc.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\y40c3ug8eo-{0}-ooo3j1zg9r-ooo3j1zg9r.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\5l4avas9u2-{0}-8ju3i60fix-8ju3i60fix.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\16b72tugn9-{0}-fu6bet6x4v-fu6bet6x4v.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\scqei7ymxe-{0}-ds069kwhb2-ds069kwhb2.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\upodh3v81d-{0}-o1xwt9t2ea-o1xwt9t2ea.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\tdwre8on4w-{0}-vzhyg2m3i4-vzhyg2m3i4.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\og4uq0g8qp-{0}-cd54x72nqx-cd54x72nqx.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\pdj2oswtlu-{0}-2ak1521il7-2ak1521il7.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\kq6gjb7pw0-{0}-5nmdlpipj2-5nmdlpipj2.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\kuuywh7mhh-{0}-z1ywsx88v6-z1ywsx88v6.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\kaww9g5cwt-{0}-ygsf4wq2w1-ygsf4wq2w1.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\0wtdexl0yn-{0}-hfik73shoh-hfik73shoh.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\inwdgkx1qz-{0}-kj6qnghod7-kj6qnghod7.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\88220okk0s-{0}-kjvumbgzkg-kjvumbgzkg.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\hw3gaee93r-{0}-i2hgl90hiw-i2hgl90hiw.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\yqbtws6c1f-{0}-ndaa1pdk4b-ndaa1pdk4b.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\rncr8vdl6u-{0}-c0911rtwet-c0911rtwet.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\d2dwovbbd2-{0}-gefee4kvks-gefee4kvks.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\qsi8n6azx5-{0}-ev2q2ymf6a-ev2q2ymf6a.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\32f5a1so9h-{0}-gzv7p0oxrt-gzv7p0oxrt.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\6ppguyvbyg-{0}-zag4u9vlvj-zag4u9vlvj.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\rsgxqsehts-{0}-rwm3urey0t-rwm3urey0t.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\d8q2guvw5f-{0}-stweb8hy20-stweb8hy20.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\g75oh5oitq-{0}-i2hgl90hiw-i2hgl90hiw.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\xac10t1agt-{0}-x2ikfdq57u-x2ikfdq57u.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\y9tt5ol0dq-{0}-c0911rtwet-c0911rtwet.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\cx8rkastyy-{0}-cyi1x99uwh-cyi1x99uwh.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\8esruvywdi-{0}-jbvisn2iv1-jbvisn2iv1.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\wu1sfqx20z-{0}-k8q04powl9-k8q04powl9.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\azexvw1p89-{0}-vv3x68qxcv-vv3x68qxcv.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\wgil89aun4-{0}-i8uxjq9ypu-i8uxjq9ypu.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\2lsuf2cnho-{0}-gyzayn9k49-gyzayn9k49.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ey06spntma-{0}-7ptoi7yob8-7ptoi7yob8.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\krdco03bwf-{0}-9t1v4ivwlr-9t1v4ivwlr.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\9ldebi3g9f-{0}-du1eunzuz7-du1eunzuz7.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\j5y0fgm08z-{0}-5oz1qkihmy-5oz1qkihmy.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\479af51x5a-{0}-w7w0lwybe3-w7w0lwybe3.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\xtr4i2tiyy-{0}-r9insv7cyb-r9insv7cyb.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\8l5pp5gd6h-{0}-fvlpci63c8-fvlpci63c8.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\bm4zxcfx6a-{0}-4z3zb4feri-4z3zb4feri.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\m82cqcgw9q-{0}-kdvckvdl0s-kdvckvdl0s.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\4wdoc7ptu4-{0}-d238cgsanl-d238cgsanl.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\nzfvtp9k3f-{0}-i8uxjq9ypu-i8uxjq9ypu.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ps9u9bdebh-{0}-grdie5v0g1-grdie5v0g1.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\uv2bb8q81x-{0}-7ptoi7yob8-7ptoi7yob8.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\nicxxduzpd-{0}-xfli8j9nd0-xfli8j9nd0.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\m2mg7y64bx-{0}-13q2acvnbp-13q2acvnbp.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\263jwxwl4y-{0}-whjmslv45d-whjmslv45d.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ajh8mie9kq-{0}-7sbppctva2-7sbppctva2.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\wvn74uwwrz-{0}-xsevh2111i-xsevh2111i.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\tc5v2oy5a9-{0}-fvlpci63c8-fvlpci63c8.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\uhqa1jlmcn-{0}-0m8a5wjaa7-0m8a5wjaa7.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\1p2rfppjsy-{0}-kdvckvdl0s-kdvckvdl0s.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\4k4z5crheh-{0}-vv3x68qxcv-vv3x68qxcv.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\4z4vra1c0k-{0}-i8uxjq9ypu-i8uxjq9ypu.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\kir79s07rq-{0}-rsrywf16ij-rsrywf16ij.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\ci016mc6jy-{0}-7ptoi7yob8-7ptoi7yob8.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\lt79nrbea1-{0}-qmufek2ovh-qmufek2ovh.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\aydmry90xr-{0}-du1eunzuz7-du1eunzuz7.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\fkvr752eil-{0}-p0ntvco9gh-p0ntvco9gh.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\v00zudqify-{0}-lvrsyn9q52-lvrsyn9q52.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\5byxg40gfb-{0}-310cw1wcui-310cw1wcui.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\lz6rfdhaj5-{0}-fvlpci63c8-fvlpci63c8.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\e2oxdic93z-{0}-mbe3mpjfdr-mbe3mpjfdr.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\s9a6h7my7w-{0}-kdvckvdl0s-kdvckvdl0s.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\v1hyxvf8ew-{0}-d238cgsanl-d238cgsanl.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\g4gixzlje2-{0}-i8uxjq9ypu-i8uxjq9ypu.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\8w3i9tek3b-{0}-q6cxgk4169-q6cxgk4169.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\8h3el4zmfy-{0}-7ptoi7yob8-7ptoi7yob8.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\oqvg90rc1a-{0}-rc4gk7aj5m-rc4gk7aj5m.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\g5flzwf552-{0}-13q2acvnbp-13q2acvnbp.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\fu002hkzfb-{0}-v5nxwj5hn1-v5nxwj5hn1.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\cwjimblz60-{0}-29mv7s79tb-29mv7s79tb.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\24oa5e2nf4-{0}-32d226yawz-32d226yawz.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\1jm5stzk6d-{0}-fvlpci63c8-fvlpci63c8.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\fhrkmsob30-{0}-19rv3hjv3m-19rv3hjv3m.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\3xelm5vimd-{0}-kdvckvdl0s-kdvckvdl0s.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\bszdftf63o-{0}-zafbdq5ugl-zafbdq5ugl.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\y03z1xa2jz-{0}-q6xhuvnm9d-q6xhuvnm9d.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\syyqbe6fgz-{0}-xsjsbo1p2j-xsjsbo1p2j.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\xia2sq1azy-{0}-biu5b5iuog-biu5b5iuog.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\3csx4l85fq-{0}-m0ksaommmi-m0ksaommmi.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\iv7hl8t1ek-{0}-z1dxidpcmm-z1dxidpcmm.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\xxv0i3cgje-{0}-z1dxidpcmm-z1dxidpcmm.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\staticwebassets.build.json
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\staticwebassets.development.json
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\swae.build.ex.cache
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\MOM.dll
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\refint\MOM.dll
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\MOM.pdb
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\MOM.genruntimeconfig.cache
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\ref\MOM.dll
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\06cozjskh2-{0}-o9d4650okq-o9d4650okq.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\q0q7hmpq79-{0}-dm7q7n9f65-dm7q7n9f65.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\jyko6tryp6-{0}-zpc3ejiyg4-zpc3ejiyg4.gz
+D:\6th sem Btech\ASP.NET PROJECT\Project\MOM\MOM\obj\Debug\net10.0\compressed\5jxd3n1a2r-{0}-wba1wgatn1-wba1wgatn1.gz
+E:\MOM\MOM\bin\Debug\net10.0\appsettings.Development.json
+E:\MOM\MOM\bin\Debug\net10.0\appsettings.json
+E:\MOM\MOM\bin\Debug\net10.0\MOM.staticwebassets.runtime.json
+E:\MOM\MOM\bin\Debug\net10.0\MOM.staticwebassets.endpoints.json
+E:\MOM\MOM\bin\Debug\net10.0\MOM.exe
+E:\MOM\MOM\bin\Debug\net10.0\MOM.deps.json
+E:\MOM\MOM\bin\Debug\net10.0\MOM.runtimeconfig.json
+E:\MOM\MOM\bin\Debug\net10.0\MOM.dll
+E:\MOM\MOM\bin\Debug\net10.0\MOM.pdb
+E:\MOM\MOM\obj\Debug\net10.0\rpswa.dswa.cache.json
+E:\MOM\MOM\obj\Debug\net10.0\MOM.GeneratedMSBuildEditorConfig.editorconfig
+E:\MOM\MOM\obj\Debug\net10.0\MOM.AssemblyInfoInputs.cache
+E:\MOM\MOM\obj\Debug\net10.0\MOM.AssemblyInfo.cs
+E:\MOM\MOM\obj\Debug\net10.0\MOM.csproj.CoreCompileInputs.cache
+E:\MOM\MOM\obj\Debug\net10.0\MOM.MvcApplicationPartsAssemblyInfo.cache
+E:\MOM\MOM\obj\Debug\net10.0\MOM.RazorAssemblyInfo.cache
+E:\MOM\MOM\obj\Debug\net10.0\MOM.RazorAssemblyInfo.cs
+E:\MOM\MOM\obj\Debug\net10.0\rjimswa.dswa.cache.json
+E:\MOM\MOM\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+E:\MOM\MOM\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+E:\MOM\MOM\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\MOM\MOM\obj\Debug\net10.0\scopedcss\bundle\MOM.styles.css
+E:\MOM\MOM\obj\Debug\net10.0\scopedcss\projectbundle\MOM.bundle.scp.css
+E:\MOM\MOM\obj\Debug\net10.0\compressed\q0q7hmpq79-{0}-dm7q7n9f65-dm7q7n9f65.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\jyko6tryp6-{0}-zpc3ejiyg4-zpc3ejiyg4.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\5jxd3n1a2r-{0}-wba1wgatn1-wba1wgatn1.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\06cozjskh2-{0}-o9d4650okq-o9d4650okq.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ebg96rvb19-{0}-1btxpmx81r-1btxpmx81r.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\bs29xfjatu-{0}-8q78rmbpvf-8q78rmbpvf.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ru3dclc4zh-{0}-ive1fon2cn-ive1fon2cn.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\hzhmyzy93d-{0}-desdzcnoj1-desdzcnoj1.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\csa1m2bdgx-{0}-dnf7dhsljn-dnf7dhsljn.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\f2naxgyorq-{0}-hjm2tnjnhn-hjm2tnjnhn.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\p01ju0xziy-{0}-xu6geec8od-xu6geec8od.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\z6h0l8vo4l-{0}-mxneg49f1y-mxneg49f1y.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\sv3r3zaati-{0}-7bfv779k36-7bfv779k36.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\cgxle01m31-{0}-jwa1bmm0tt-jwa1bmm0tt.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\0nd249isil-{0}-soqi5c11ed-soqi5c11ed.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\aa5g84h272-{0}-macq4x42jj-macq4x42jj.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\g2fmcikfko-{0}-bxiymeek5l-bxiymeek5l.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\b8xd8y5o4h-{0}-33x3d0sxjr-33x3d0sxjr.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\53ftl4aseo-{0}-kpcjzrmtz3-kpcjzrmtz3.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\4yka040o21-{0}-qmxcom18xw-qmxcom18xw.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\75k265wvdd-{0}-6g9bmn0qbn-6g9bmn0qbn.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ydkncqj03o-{0}-wrw15yqr9v-wrw15yqr9v.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\x1basa1xxu-{0}-oblighs122-oblighs122.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\qq1j7wrbn5-{0}-ciu8nsl1as-ciu8nsl1as.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\8wwzj9ic6n-{0}-6b164h0wwb-6b164h0wwb.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\5gcl67e0gr-{0}-muulo9413e-muulo9413e.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\0ed5f2vk0r-{0}-5aafp9r8xd-5aafp9r8xd.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\7cv989o2rr-{0}-grg3ncm905-grg3ncm905.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\c4wthqmxf2-{0}-nm2dbeqsgx-nm2dbeqsgx.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\03n8cqjdlo-{0}-d5tf6u1a9n-d5tf6u1a9n.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\rmd4l4t9b5-{0}-aqhx9m0mdo-aqhx9m0mdo.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ydrxpyukg7-{0}-yhtq6le8k4-yhtq6le8k4.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\c2eq4mj80q-{0}-cu2y07ff4g-cu2y07ff4g.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\bn8xqqimhe-{0}-7c39kfhktm-7c39kfhktm.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\3s7v1tdr5b-{0}-42olzl9vyj-42olzl9vyj.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\9hsuunzb9g-{0}-bksbu3h6ky-bksbu3h6ky.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\a3fjqlwafv-{0}-23rle9p4ts-23rle9p4ts.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\bhvan4b93b-{0}-0s737lq75i-0s737lq75i.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\71axfjmefw-{0}-e1f1taxdyt-e1f1taxdyt.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\vlck5od7d7-{0}-4ozvc5mflj-4ozvc5mflj.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\uz7ywqj45n-{0}-s3m4vvi4w3-s3m4vvi4w3.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\obrkjn7d95-{0}-m9v95kxhco-m9v95kxhco.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\emsgb9rjxv-{0}-km09paj2x1-km09paj2x1.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\cx2uqvfiwk-{0}-garerei2dg-garerei2dg.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ad6olwuju6-{0}-3nrkdr1149-3nrkdr1149.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ywjpmwccli-{0}-ax2y67r1mw-ax2y67r1mw.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\88rckt1nme-{0}-78n5mxg75s-78n5mxg75s.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\55hddy2ezd-{0}-oht9row9vi-oht9row9vi.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\1suei7l0wd-{0}-pllamxfz1g-pllamxfz1g.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\uq84odn3tn-{0}-44kqqadgr5-44kqqadgr5.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\5nr6kqenb6-{0}-u0e5tkdb0o-u0e5tkdb0o.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\cj22u9565z-{0}-b8wul77q0p-b8wul77q0p.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\0ge9tn0v6i-{0}-6i9jof1t65-6i9jof1t65.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\snm3iaxjlc-{0}-swfaw2f6v8-swfaw2f6v8.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\2gpc2ljn5x-{0}-ygmqaffb7m-ygmqaffb7m.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\93dxphfc2w-{0}-6y1w587qeu-6y1w587qeu.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\hnm55vw8xr-{0}-qdd0ofy7yn-qdd0ofy7yn.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\jxvd5of0ds-{0}-ho0d1k5s6r-ho0d1k5s6r.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\gmc93n5o0m-{0}-4udlh72t27-4udlh72t27.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\vov3yo3xb0-{0}-26f9b7qkas-26f9b7qkas.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ze7iviu0xk-{0}-bqjiyaj88i-bqjiyaj88i.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\syhp24s8o9-{0}-c2jlpeoesf-c2jlpeoesf.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\uos113jp9r-{0}-erw9l3u2r3-erw9l3u2r3.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\sa80mqbfiy-{0}-aexeepp0ev-aexeepp0ev.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\r6xsz091js-{0}-d7shbmvgxk-d7shbmvgxk.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\muj0cbjcxq-{0}-ausgxo2sd3-ausgxo2sd3.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\hekmcauh3h-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\a14isvk5fo-{0}-cosvhxvwiu-cosvhxvwiu.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\vi3mbofuyl-{0}-ub07r2b239-ub07r2b239.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\rblmekigug-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\za0i3kqyhf-{0}-b7pk76d08c-b7pk76d08c.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\jj17xy0ppa-{0}-fsbi9cje9m-fsbi9cje9m.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\3vo7iojdtg-{0}-rzd6atqjts-rzd6atqjts.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\0lzj16ldly-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\0n0ymguddy-{0}-dxx9fxp4il-dxx9fxp4il.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\invewfvyyz-{0}-jd9uben2k1-jd9uben2k1.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\p2v3cxyrtl-{0}-khv3u5hwcm-khv3u5hwcm.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\sl3b78apvj-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\2nz2rin9t8-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\cvaupfu82r-{0}-c2oey78nd0-c2oey78nd0.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\stgk7xib8b-{0}-tdbxkamptv-tdbxkamptv.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\iicx2kdlpr-{0}-j5mq2jizvt-j5mq2jizvt.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\1du65ycvpu-{0}-06098lyss8-06098lyss8.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\p5qgjgmg0y-{0}-nvvlpmu67g-nvvlpmu67g.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\b4i1hhoqc9-{0}-s35ty4nyc5-s35ty4nyc5.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\0o399k66dt-{0}-pj5nd1wqec-pj5nd1wqec.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\dwciv0wbjc-{0}-46ein0sx1k-46ein0sx1k.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\gahbsgpluu-{0}-v0zj4ognzu-v0zj4ognzu.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\3r4lbeoub7-{0}-37tfw0ft22-37tfw0ft22.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\02uatsgluz-{0}-hrwsygsryq-hrwsygsryq.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\bsdnshjuln-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\cxgot0kuxt-{0}-ft3s53vfgj-ft3s53vfgj.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\bmzebg4w4z-{0}-6cfz1n2cew-6cfz1n2cew.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\gy1bmp6hh1-{0}-6pdc2jztkx-6pdc2jztkx.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\gto01e28id-{0}-493y06b0oq-493y06b0oq.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\zgpvp9oxrk-{0}-iovd86k7lj-iovd86k7lj.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\63tk3psudh-{0}-vr1egmr9el-vr1egmr9el.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ce8ugv6n64-{0}-kbrnm935zg-kbrnm935zg.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\v8cxqn6wdq-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\k7hyiki53d-{0}-y7v9cxd14o-y7v9cxd14o.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\c0ju0vwjic-{0}-notf2xhcfb-notf2xhcfb.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\rdekrh8jva-{0}-h1s4sie4z3-h1s4sie4z3.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\hc91mv42s9-{0}-63fj8s7r0e-63fj8s7r0e.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\x0dx6cmqdt-{0}-0j3bgjxly4-0j3bgjxly4.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\0mhruio1pl-{0}-l1e4ka8ihh-l1e4ka8ihh.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\h0axmq0ph1-{0}-fiys9o3a1r-fiys9o3a1r.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\j2qntm1lyp-{0}-q9wpiwz2yt-q9wpiwz2yt.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\uofwc3x8h0-{0}-26dpz2j6td-26dpz2j6td.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\us6zxyf4i8-{0}-d155qmw4en-d155qmw4en.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ztb906mq0y-{0}-3syr3i6nkq-3syr3i6nkq.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\u5ir58smzx-{0}-xe8w7kdjf1-xe8w7kdjf1.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\bw2h227m74-{0}-ia277sb9mq-ia277sb9mq.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\09bdlgtb8n-{0}-6rc4yphg3u-6rc4yphg3u.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\gkr57pd6z8-{0}-gus50xiow7-gus50xiow7.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\0j82ei3157-{0}-byfxa2q433-byfxa2q433.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\nczmrzll9p-{0}-dub3jmfsej-dub3jmfsej.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\gj137bp08o-{0}-793wl5mjvj-793wl5mjvj.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\mvsvz1w4rx-{0}-g0o4588csz-g0o4588csz.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\57nasstpvg-{0}-npai89qr2g-npai89qr2g.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\zjvyv65s7v-{0}-p7rq9v56be-p7rq9v56be.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\hsoqcj6knt-{0}-hoz3n3fble-hoz3n3fble.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\wwl0stqcfy-{0}-q5bu31jsre-q5bu31jsre.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\oxi4b5lua3-{0}-6khq6orp26-6khq6orp26.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\xpfydet9ys-{0}-op2htdhwmk-op2htdhwmk.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\di7xcvxqfl-{0}-5npb2eflvz-5npb2eflvz.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\b5r6aakv6m-{0}-w176c2voxc-w176c2voxc.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\vpmkxo5hxz-{0}-w176c2voxc-w176c2voxc.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\v8bnjuyq2k-{0}-amtrfovbvr-amtrfovbvr.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\z22r8dpp99-{0}-iwrw2mob84-iwrw2mob84.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\xbph3xjun0-{0}-9dpxm548qz-9dpxm548qz.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\yheq0d5tu9-{0}-hvaeszwkne-hvaeszwkne.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\3oqhigl8v5-{0}-kx3cwpk1ir-kx3cwpk1ir.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\klj9o6ur3y-{0}-fvu7mpv3tu-fvu7mpv3tu.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\qn5t8d275o-{0}-5yr1v78l1b-5yr1v78l1b.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\h3fdu1s649-{0}-0kqpqjwhch-0kqpqjwhch.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\cqe2yw0fee-{0}-60cly14dx9-60cly14dx9.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\q6xi64vssf-{0}-7tc8l4n187-7tc8l4n187.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ie8uzcf4qx-{0}-8nme53eake-8nme53eake.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\n67zp89ffi-{0}-4u5wbjocjp-4u5wbjocjp.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\wd29pvwsjp-{0}-0avqq5jqjq-0avqq5jqjq.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\3c5imgu649-{0}-rz1207cl6p-rz1207cl6p.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\wttjknkk4y-{0}-z4np57r40p-z4np57r40p.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\994rkbwku2-{0}-zdybs0gz2x-zdybs0gz2x.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\1w3hxwk72k-{0}-qtng922eca-qtng922eca.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\rzwcrqhh67-{0}-d5fhj7x1da-d5fhj7x1da.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\fr3wwlw678-{0}-04ouavtqae-04ouavtqae.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\q0e5h3hnur-{0}-etzs2n9rmc-etzs2n9rmc.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\gd5yzdrj6z-{0}-qr24nch3d6-qr24nch3d6.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\hlq7905zmh-{0}-4ci4rvdc12-4ci4rvdc12.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\7rt7qh3zao-{0}-lpl8tratio-lpl8tratio.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\wnadejspng-{0}-ypojrgjh6b-ypojrgjh6b.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\av6ij613t5-{0}-4ci4rvdc12-4ci4rvdc12.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\3jl09tcyj1-{0}-jkpbbuxutj-jkpbbuxutj.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\1uceoxm7jj-{0}-4nmkrojrvh-4nmkrojrvh.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\4yc7gcvvk4-{0}-2uz50l53ux-2uz50l53ux.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\uo9q0ac1qo-{0}-l9b6kbh2qk-l9b6kbh2qk.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\9gxdcwemjp-{0}-5asm2znyvh-5asm2znyvh.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\d8y9zphlcd-{0}-7v10ce6pz0-7v10ce6pz0.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\mgvov4738q-{0}-w1hifj9h6x-w1hifj9h6x.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\d6h0majzwz-{0}-2a5arjvktv-2a5arjvktv.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\3vvl6nus0z-{0}-gv9pi29j6k-gv9pi29j6k.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\clkjtgxndy-{0}-z4z4oqd1dn-z4z4oqd1dn.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\8ldmv2rrhb-{0}-f0tc703sj7-f0tc703sj7.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\5tabh207fv-{0}-qi3mvvbyab-qi3mvvbyab.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\daopphopt6-{0}-dksj989yc3-dksj989yc3.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\mg6fujsjrm-{0}-3ctmmvxtq3-3ctmmvxtq3.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\nzzw4mcgta-{0}-vm8vd1igla-vm8vd1igla.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\zz625gfi57-{0}-3bun0x71tx-3bun0x71tx.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\lqn00nqvq1-{0}-57i0u2mj4a-57i0u2mj4a.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\0u7kaw7qww-{0}-6l7eq68hvo-6l7eq68hvo.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\yzv78y7ufm-{0}-k77qcjgko6-k77qcjgko6.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\h7glz33v2z-{0}-1ff6pbdrk1-1ff6pbdrk1.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\h6gv4gu2n0-{0}-60k8738q4o-60k8738q4o.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\55v02j13tk-{0}-tjcbl6mk1g-tjcbl6mk1g.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\oiw1kjci3j-{0}-lfpr6x7jeo-lfpr6x7jeo.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\2316wsk8v6-{0}-uolh8yfloh-uolh8yfloh.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\gze0tn3aez-{0}-lo0zg2sgh1-lo0zg2sgh1.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\61vjv09bvq-{0}-ctt0bfz1w1-ctt0bfz1w1.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ee2zjz3vej-{0}-h2o58nhzl7-h2o58nhzl7.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\hbdb9jcni5-{0}-lpss4lbx5a-lpss4lbx5a.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\6w1qefscfv-{0}-ktchm9ayt0-ktchm9ayt0.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\rrgwihzao3-{0}-9ias62304g-9ias62304g.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\tzhc85gw6q-{0}-c5rt4oww0x-c5rt4oww0x.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\rthshwwip0-{0}-lqxuq6vqzr-lqxuq6vqzr.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ahw1pp9wu6-{0}-6nz2gmhv5l-6nz2gmhv5l.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\8fn0mcwwlb-{0}-hxog6fcyr4-hxog6fcyr4.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\q25gifngri-{0}-lm8dp4lv0w-lm8dp4lv0w.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\s0yns26q27-{0}-jur1xxgpnu-jur1xxgpnu.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\7q1m5dweku-{0}-i60gq3b471-i60gq3b471.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\8n4mfeirnl-{0}-rcmvdw2b9m-rcmvdw2b9m.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\33ycrlnoui-{0}-1u323rh1ss-1u323rh1ss.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ixb8bajnmb-{0}-nns4ip7vt3-nns4ip7vt3.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\vcftvp8mlo-{0}-1bfu7gjct0-1bfu7gjct0.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ko1qncdto2-{0}-omj9vwjuea-omj9vwjuea.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\9utwsw32rp-{0}-y8ce60799y-y8ce60799y.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\6cabtpvgkc-{0}-92z9bhr1g6-92z9bhr1g6.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\81hx1dsu23-{0}-maem8tz1y1-maem8tz1y1.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\qkzqce6gkx-{0}-w8wzccaa9a-w8wzccaa9a.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\smojkykpqy-{0}-1np5r113la-1np5r113la.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\1857jtq5mf-{0}-j23cl28jww-j23cl28jww.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\4g8stn6gqp-{0}-b864n505hv-b864n505hv.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\l5ugs1wy0c-{0}-7nbho4q2kw-7nbho4q2kw.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\hauxeqq4p9-{0}-5waifojbdh-5waifojbdh.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\w86t3s0wu0-{0}-liga2smdmf-liga2smdmf.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\07oiuzcloh-{0}-aylx67k3ya-aylx67k3ya.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\1ej495ej0n-{0}-zrqg1ly84r-zrqg1ly84r.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\silgitkseq-{0}-jziz642yxc-jziz642yxc.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\89i9ju6eyr-{0}-9knvgyrlra-9knvgyrlra.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\1by013n2o8-{0}-ejo39qf9tf-ejo39qf9tf.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ed0co3zdm1-{0}-w19p9kp8sw-w19p9kp8sw.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\sgbk16cs08-{0}-g0v67f5s2t-g0v67f5s2t.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\4n321k1vnc-{0}-nv5794wazo-nv5794wazo.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\3fpx3p0fqj-{0}-clpogu5vne-clpogu5vne.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\30bgizzezz-{0}-yu1hlk89jp-yu1hlk89jp.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\qf7asyaaig-{0}-a6xvyji765-a6xvyji765.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\hi3oll2dv8-{0}-b5hww0ggbw-b5hww0ggbw.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\4f7fe1gi45-{0}-x6xgesmf00-x6xgesmf00.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\zsm59wbzsd-{0}-q5l3le4q4w-q5l3le4q4w.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\b265142s9r-{0}-bc96r9llyp-bc96r9llyp.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\v3va2r1nvg-{0}-nyn0uaethe-nyn0uaethe.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\4rg35og6dg-{0}-cst3vdzi8i-cst3vdzi8i.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\eseinbzh7g-{0}-yr3uq4tf51-yr3uq4tf51.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\r88rr9xqot-{0}-owj5rgtlkz-owj5rgtlkz.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\lhz7huctm1-{0}-4jz0w2b6yn-4jz0w2b6yn.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\b8h2j9h10d-{0}-j11y1djvar-j11y1djvar.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\gb64o3ope7-{0}-c1asqijumw-c1asqijumw.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\932vl6m22e-{0}-vsxm3gpaf6-vsxm3gpaf6.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\vzf8wkwph9-{0}-4w7mwkm63y-4w7mwkm63y.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\cqr2uw9393-{0}-g0116wkmhc-g0116wkmhc.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\hokn7s3vo7-{0}-04uw5mhrac-04uw5mhrac.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\n33uenyiu6-{0}-fdxkfe2l6q-fdxkfe2l6q.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\gqbcqou5jd-{0}-bhlzm56g6a-bhlzm56g6a.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\g6vyvvyak8-{0}-6roh6mmt2o-6roh6mmt2o.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\65d3r5mme1-{0}-jcey8y1gqq-jcey8y1gqq.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\bd72uazu22-{0}-4w2zdmsbpl-4w2zdmsbpl.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\bujqzuy02m-{0}-h7usffn2vc-h7usffn2vc.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\tc5udl1966-{0}-pmh8d94hnh-pmh8d94hnh.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\guj8knnlre-{0}-055odzan2o-055odzan2o.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\sm37u6d030-{0}-6148y5irp3-6148y5irp3.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ukwus4qr9y-{0}-x8vt2qtebv-x8vt2qtebv.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ayjd8bn35v-{0}-syuls632uh-syuls632uh.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\h8dw9ngj7x-{0}-77g1evjc2i-77g1evjc2i.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\c828zb3bf4-{0}-h1geeroize-h1geeroize.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\vuyi79iif4-{0}-xfhqjj3f7r-xfhqjj3f7r.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\vst4ipgp68-{0}-q94mwqk4d0-q94mwqk4d0.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\i9lzdq210i-{0}-osz6sswz4k-osz6sswz4k.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\t6fjqz3c03-{0}-r6spmo8cjm-r6spmo8cjm.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\r7cf4eo8gf-{0}-ls1gpx4gx8-ls1gpx4gx8.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\p9c0pj12ed-{0}-17pujapfcp-17pujapfcp.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\trx6hglvmy-{0}-xv2j6wyybd-xv2j6wyybd.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\gbhm4vxfw1-{0}-0w0am2dyor-0w0am2dyor.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\xr84wu7fzg-{0}-xrtvwltezz-xrtvwltezz.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ytwv9yf68h-{0}-2aq31ju8tf-2aq31ju8tf.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\9rm6j6kjwz-{0}-ldz1us87uw-ldz1us87uw.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\5n906ft4tg-{0}-ev1lyke8mn-ev1lyke8mn.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\x20tc2i4wr-{0}-9uc2rdkn95-9uc2rdkn95.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\2l9ur21p50-{0}-prrm2iit0b-prrm2iit0b.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\8avozpb6fq-{0}-aonkeqtd5m-aonkeqtd5m.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\gqh6s1zj3l-{0}-lu7m4wdamr-lu7m4wdamr.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\qeywvn471g-{0}-ie3haj9si3-ie3haj9si3.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\azv8xuf4jd-{0}-qoz31okhpd-qoz31okhpd.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\hh70ejtnr3-{0}-2ym9zzhula-2ym9zzhula.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\17m9cyoh8q-{0}-1mhglnqr4f-1mhglnqr4f.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\3fb3r2zemw-{0}-x2955abxjv-x2955abxjv.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\f32m2ntsfu-{0}-51zvsgtj4r-51zvsgtj4r.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\hh5v5d1f47-{0}-v4avpatnse-v4avpatnse.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\fvykkpxmfw-{0}-or1ianguiv-or1ianguiv.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\51o33jzw8y-{0}-1g8oohfvfb-1g8oohfvfb.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\pnbfg3rpst-{0}-rrp2yes3yx-rrp2yes3yx.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\672595468z-{0}-smyme69y8l-smyme69y8l.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\z18dksmclg-{0}-le7qn1ks8w-le7qn1ks8w.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\7ta0m4pwsx-{0}-1psedzxyvy-1psedzxyvy.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\8n7b5mqzn0-{0}-oxf1d46092-oxf1d46092.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ient2ewazg-{0}-sx4ujvhc95-sx4ujvhc95.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\x3wwkat3kx-{0}-rfj7vqryno-rfj7vqryno.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\7xp8dy2o6d-{0}-ic7sde8ea1-ic7sde8ea1.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\e7ab4vtrb6-{0}-u1zzzf26r7-u1zzzf26r7.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\x3yanxtywl-{0}-tbnmz6dco5-tbnmz6dco5.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\h9fu3z1lsn-{0}-m9gidf39o9-m9gidf39o9.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ofylutbazi-{0}-qgxvj8x38a-qgxvj8x38a.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ceyvguia1d-{0}-x2ey77ab0i-x2ey77ab0i.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\nhqjb918vx-{0}-uetj6j53ri-uetj6j53ri.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\dk98vmeusq-{0}-2ulas40tya-2ulas40tya.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\euwnm2ue0w-{0}-mjhdnqnz2x-mjhdnqnz2x.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\lx7sf545cy-{0}-g38rxinb1z-g38rxinb1z.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\gwfcmc552k-{0}-kuxlz4b4nd-kuxlz4b4nd.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ca0pfr7e99-{0}-7a3xe5oeqv-7a3xe5oeqv.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\rrb4tozgu2-{0}-7q1jgl0y0v-7q1jgl0y0v.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\jpa6ygpw2a-{0}-arvflyfnzs-arvflyfnzs.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\p6t5mdknbn-{0}-9sxpojx4it-9sxpojx4it.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\jwlnlxmm2l-{0}-lw40dzkqqi-lw40dzkqqi.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\lkwa0dzns8-{0}-4pgst20knc-4pgst20knc.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\y40c3ug8eo-{0}-ooo3j1zg9r-ooo3j1zg9r.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\5l4avas9u2-{0}-8ju3i60fix-8ju3i60fix.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\16b72tugn9-{0}-fu6bet6x4v-fu6bet6x4v.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\scqei7ymxe-{0}-ds069kwhb2-ds069kwhb2.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\upodh3v81d-{0}-o1xwt9t2ea-o1xwt9t2ea.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\tdwre8on4w-{0}-vzhyg2m3i4-vzhyg2m3i4.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\og4uq0g8qp-{0}-cd54x72nqx-cd54x72nqx.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\pdj2oswtlu-{0}-2ak1521il7-2ak1521il7.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\kq6gjb7pw0-{0}-5nmdlpipj2-5nmdlpipj2.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\kuuywh7mhh-{0}-z1ywsx88v6-z1ywsx88v6.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\kaww9g5cwt-{0}-ygsf4wq2w1-ygsf4wq2w1.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\0wtdexl0yn-{0}-hfik73shoh-hfik73shoh.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\inwdgkx1qz-{0}-kj6qnghod7-kj6qnghod7.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\88220okk0s-{0}-kjvumbgzkg-kjvumbgzkg.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\hw3gaee93r-{0}-i2hgl90hiw-i2hgl90hiw.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\yqbtws6c1f-{0}-ndaa1pdk4b-ndaa1pdk4b.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\rncr8vdl6u-{0}-c0911rtwet-c0911rtwet.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\d2dwovbbd2-{0}-gefee4kvks-gefee4kvks.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\qsi8n6azx5-{0}-ev2q2ymf6a-ev2q2ymf6a.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\32f5a1so9h-{0}-gzv7p0oxrt-gzv7p0oxrt.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\6ppguyvbyg-{0}-zag4u9vlvj-zag4u9vlvj.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\rsgxqsehts-{0}-rwm3urey0t-rwm3urey0t.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\d8q2guvw5f-{0}-stweb8hy20-stweb8hy20.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\g75oh5oitq-{0}-i2hgl90hiw-i2hgl90hiw.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\xac10t1agt-{0}-x2ikfdq57u-x2ikfdq57u.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\y9tt5ol0dq-{0}-c0911rtwet-c0911rtwet.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\cx8rkastyy-{0}-cyi1x99uwh-cyi1x99uwh.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\8esruvywdi-{0}-jbvisn2iv1-jbvisn2iv1.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\wu1sfqx20z-{0}-k8q04powl9-k8q04powl9.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\azexvw1p89-{0}-vv3x68qxcv-vv3x68qxcv.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\wgil89aun4-{0}-i8uxjq9ypu-i8uxjq9ypu.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\2lsuf2cnho-{0}-gyzayn9k49-gyzayn9k49.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ey06spntma-{0}-7ptoi7yob8-7ptoi7yob8.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\krdco03bwf-{0}-9t1v4ivwlr-9t1v4ivwlr.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\9ldebi3g9f-{0}-du1eunzuz7-du1eunzuz7.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\j5y0fgm08z-{0}-5oz1qkihmy-5oz1qkihmy.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\479af51x5a-{0}-w7w0lwybe3-w7w0lwybe3.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\xtr4i2tiyy-{0}-r9insv7cyb-r9insv7cyb.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\8l5pp5gd6h-{0}-fvlpci63c8-fvlpci63c8.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\bm4zxcfx6a-{0}-4z3zb4feri-4z3zb4feri.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\m82cqcgw9q-{0}-kdvckvdl0s-kdvckvdl0s.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\4wdoc7ptu4-{0}-d238cgsanl-d238cgsanl.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\nzfvtp9k3f-{0}-i8uxjq9ypu-i8uxjq9ypu.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ps9u9bdebh-{0}-grdie5v0g1-grdie5v0g1.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\uv2bb8q81x-{0}-7ptoi7yob8-7ptoi7yob8.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\nicxxduzpd-{0}-xfli8j9nd0-xfli8j9nd0.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\m2mg7y64bx-{0}-13q2acvnbp-13q2acvnbp.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\263jwxwl4y-{0}-whjmslv45d-whjmslv45d.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ajh8mie9kq-{0}-7sbppctva2-7sbppctva2.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\wvn74uwwrz-{0}-xsevh2111i-xsevh2111i.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\tc5v2oy5a9-{0}-fvlpci63c8-fvlpci63c8.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\uhqa1jlmcn-{0}-0m8a5wjaa7-0m8a5wjaa7.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\1p2rfppjsy-{0}-kdvckvdl0s-kdvckvdl0s.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\4k4z5crheh-{0}-vv3x68qxcv-vv3x68qxcv.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\4z4vra1c0k-{0}-i8uxjq9ypu-i8uxjq9ypu.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\kir79s07rq-{0}-rsrywf16ij-rsrywf16ij.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\ci016mc6jy-{0}-7ptoi7yob8-7ptoi7yob8.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\lt79nrbea1-{0}-qmufek2ovh-qmufek2ovh.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\aydmry90xr-{0}-du1eunzuz7-du1eunzuz7.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\fkvr752eil-{0}-p0ntvco9gh-p0ntvco9gh.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\v00zudqify-{0}-lvrsyn9q52-lvrsyn9q52.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\5byxg40gfb-{0}-310cw1wcui-310cw1wcui.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\lz6rfdhaj5-{0}-fvlpci63c8-fvlpci63c8.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\e2oxdic93z-{0}-mbe3mpjfdr-mbe3mpjfdr.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\s9a6h7my7w-{0}-kdvckvdl0s-kdvckvdl0s.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\v1hyxvf8ew-{0}-d238cgsanl-d238cgsanl.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\g4gixzlje2-{0}-i8uxjq9ypu-i8uxjq9ypu.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\8w3i9tek3b-{0}-q6cxgk4169-q6cxgk4169.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\8h3el4zmfy-{0}-7ptoi7yob8-7ptoi7yob8.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\oqvg90rc1a-{0}-rc4gk7aj5m-rc4gk7aj5m.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\g5flzwf552-{0}-13q2acvnbp-13q2acvnbp.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\fu002hkzfb-{0}-v5nxwj5hn1-v5nxwj5hn1.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\cwjimblz60-{0}-29mv7s79tb-29mv7s79tb.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\24oa5e2nf4-{0}-32d226yawz-32d226yawz.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\1jm5stzk6d-{0}-fvlpci63c8-fvlpci63c8.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\fhrkmsob30-{0}-19rv3hjv3m-19rv3hjv3m.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\3xelm5vimd-{0}-kdvckvdl0s-kdvckvdl0s.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\bszdftf63o-{0}-zafbdq5ugl-zafbdq5ugl.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\y03z1xa2jz-{0}-q6xhuvnm9d-q6xhuvnm9d.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\syyqbe6fgz-{0}-xsjsbo1p2j-xsjsbo1p2j.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\xia2sq1azy-{0}-biu5b5iuog-biu5b5iuog.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\3csx4l85fq-{0}-m0ksaommmi-m0ksaommmi.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\iv7hl8t1ek-{0}-z1dxidpcmm-z1dxidpcmm.gz
+E:\MOM\MOM\obj\Debug\net10.0\compressed\xxv0i3cgje-{0}-z1dxidpcmm-z1dxidpcmm.gz
+E:\MOM\MOM\obj\Debug\net10.0\staticwebassets.build.json
+E:\MOM\MOM\obj\Debug\net10.0\staticwebassets.build.json.cache
+E:\MOM\MOM\obj\Debug\net10.0\staticwebassets.development.json
+E:\MOM\MOM\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+E:\MOM\MOM\obj\Debug\net10.0\swae.build.ex.cache
+E:\MOM\MOM\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+E:\MOM\MOM\obj\Debug\net10.0\MOM.dll
+E:\MOM\MOM\obj\Debug\net10.0\refint\MOM.dll
+E:\MOM\MOM\obj\Debug\net10.0\MOM.pdb
+E:\MOM\MOM\obj\Debug\net10.0\MOM.genruntimeconfig.cache
+E:\MOM\MOM\obj\Debug\net10.0\ref\MOM.dll
+D:\MOM\MOM\bin\Debug\net10.0\appsettings.Development.json
+D:\MOM\MOM\bin\Debug\net10.0\appsettings.json
+D:\MOM\MOM\bin\Debug\net10.0\MOM.staticwebassets.endpoints.json
+D:\MOM\MOM\bin\Debug\net10.0\MOM.staticwebassets.runtime.json
+D:\MOM\MOM\bin\Debug\net10.0\MOM.exe
+D:\MOM\MOM\bin\Debug\net10.0\MOM.deps.json
+D:\MOM\MOM\bin\Debug\net10.0\MOM.runtimeconfig.json
+D:\MOM\MOM\bin\Debug\net10.0\MOM.dll
+D:\MOM\MOM\bin\Debug\net10.0\MOM.pdb
+D:\MOM\MOM\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\MOM\MOM\obj\Debug\net10.0\MOM.GeneratedMSBuildEditorConfig.editorconfig
+D:\MOM\MOM\obj\Debug\net10.0\MOM.AssemblyInfoInputs.cache
+D:\MOM\MOM\obj\Debug\net10.0\MOM.AssemblyInfo.cs
+D:\MOM\MOM\obj\Debug\net10.0\MOM.csproj.CoreCompileInputs.cache
+D:\MOM\MOM\obj\Debug\net10.0\MOM.MvcApplicationPartsAssemblyInfo.cache
+D:\MOM\MOM\obj\Debug\net10.0\MOM.RazorAssemblyInfo.cache
+D:\MOM\MOM\obj\Debug\net10.0\MOM.RazorAssemblyInfo.cs
+D:\MOM\MOM\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\MOM\MOM\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\MOM\MOM\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\MOM\MOM\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\MOM\MOM\obj\Debug\net10.0\scopedcss\bundle\MOM.styles.css
+D:\MOM\MOM\obj\Debug\net10.0\scopedcss\projectbundle\MOM.bundle.scp.css
+D:\MOM\MOM\obj\Debug\net10.0\compressed\jyko6tryp6-{0}-zpc3ejiyg4-zpc3ejiyg4.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\5jxd3n1a2r-{0}-wba1wgatn1-wba1wgatn1.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ebg96rvb19-{0}-1btxpmx81r-1btxpmx81r.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\bs29xfjatu-{0}-8q78rmbpvf-8q78rmbpvf.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ru3dclc4zh-{0}-ive1fon2cn-ive1fon2cn.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\hzhmyzy93d-{0}-desdzcnoj1-desdzcnoj1.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\csa1m2bdgx-{0}-dnf7dhsljn-dnf7dhsljn.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\f2naxgyorq-{0}-hjm2tnjnhn-hjm2tnjnhn.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\p01ju0xziy-{0}-xu6geec8od-xu6geec8od.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\z6h0l8vo4l-{0}-mxneg49f1y-mxneg49f1y.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\sv3r3zaati-{0}-7bfv779k36-7bfv779k36.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\cgxle01m31-{0}-jwa1bmm0tt-jwa1bmm0tt.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\0nd249isil-{0}-soqi5c11ed-soqi5c11ed.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\aa5g84h272-{0}-macq4x42jj-macq4x42jj.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\g2fmcikfko-{0}-bxiymeek5l-bxiymeek5l.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\b8xd8y5o4h-{0}-33x3d0sxjr-33x3d0sxjr.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\53ftl4aseo-{0}-kpcjzrmtz3-kpcjzrmtz3.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\4yka040o21-{0}-qmxcom18xw-qmxcom18xw.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\75k265wvdd-{0}-6g9bmn0qbn-6g9bmn0qbn.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ydkncqj03o-{0}-wrw15yqr9v-wrw15yqr9v.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\x1basa1xxu-{0}-oblighs122-oblighs122.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\qq1j7wrbn5-{0}-ciu8nsl1as-ciu8nsl1as.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\8wwzj9ic6n-{0}-6b164h0wwb-6b164h0wwb.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\5gcl67e0gr-{0}-muulo9413e-muulo9413e.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\0ed5f2vk0r-{0}-5aafp9r8xd-5aafp9r8xd.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\7cv989o2rr-{0}-grg3ncm905-grg3ncm905.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\c4wthqmxf2-{0}-nm2dbeqsgx-nm2dbeqsgx.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\03n8cqjdlo-{0}-d5tf6u1a9n-d5tf6u1a9n.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\rmd4l4t9b5-{0}-aqhx9m0mdo-aqhx9m0mdo.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ydrxpyukg7-{0}-yhtq6le8k4-yhtq6le8k4.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\c2eq4mj80q-{0}-cu2y07ff4g-cu2y07ff4g.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\bn8xqqimhe-{0}-7c39kfhktm-7c39kfhktm.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\3s7v1tdr5b-{0}-42olzl9vyj-42olzl9vyj.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\9hsuunzb9g-{0}-bksbu3h6ky-bksbu3h6ky.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\a3fjqlwafv-{0}-23rle9p4ts-23rle9p4ts.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\bhvan4b93b-{0}-0s737lq75i-0s737lq75i.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\71axfjmefw-{0}-e1f1taxdyt-e1f1taxdyt.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\vlck5od7d7-{0}-4ozvc5mflj-4ozvc5mflj.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\uz7ywqj45n-{0}-s3m4vvi4w3-s3m4vvi4w3.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\obrkjn7d95-{0}-m9v95kxhco-m9v95kxhco.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\emsgb9rjxv-{0}-km09paj2x1-km09paj2x1.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\cx2uqvfiwk-{0}-garerei2dg-garerei2dg.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ad6olwuju6-{0}-3nrkdr1149-3nrkdr1149.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ywjpmwccli-{0}-ax2y67r1mw-ax2y67r1mw.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\88rckt1nme-{0}-78n5mxg75s-78n5mxg75s.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\55hddy2ezd-{0}-oht9row9vi-oht9row9vi.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\1suei7l0wd-{0}-pllamxfz1g-pllamxfz1g.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\uq84odn3tn-{0}-44kqqadgr5-44kqqadgr5.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\5nr6kqenb6-{0}-u0e5tkdb0o-u0e5tkdb0o.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\cj22u9565z-{0}-b8wul77q0p-b8wul77q0p.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\0ge9tn0v6i-{0}-6i9jof1t65-6i9jof1t65.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\snm3iaxjlc-{0}-swfaw2f6v8-swfaw2f6v8.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\2gpc2ljn5x-{0}-ygmqaffb7m-ygmqaffb7m.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\93dxphfc2w-{0}-6y1w587qeu-6y1w587qeu.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\hnm55vw8xr-{0}-qdd0ofy7yn-qdd0ofy7yn.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\jxvd5of0ds-{0}-ho0d1k5s6r-ho0d1k5s6r.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\gmc93n5o0m-{0}-4udlh72t27-4udlh72t27.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\vov3yo3xb0-{0}-26f9b7qkas-26f9b7qkas.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ze7iviu0xk-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\syhp24s8o9-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\uos113jp9r-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\sa80mqbfiy-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\r6xsz091js-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\muj0cbjcxq-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\hekmcauh3h-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\a14isvk5fo-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\vi3mbofuyl-{0}-ub07r2b239-ub07r2b239.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\rblmekigug-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\za0i3kqyhf-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\jj17xy0ppa-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\3vo7iojdtg-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\0lzj16ldly-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\0n0ymguddy-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\invewfvyyz-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\p2v3cxyrtl-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\sl3b78apvj-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\2nz2rin9t8-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\cvaupfu82r-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\stgk7xib8b-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\iicx2kdlpr-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\1du65ycvpu-{0}-06098lyss8-06098lyss8.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\p5qgjgmg0y-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\b4i1hhoqc9-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\0o399k66dt-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\dwciv0wbjc-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\gahbsgpluu-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\3r4lbeoub7-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\02uatsgluz-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\bsdnshjuln-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\cxgot0kuxt-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\bmzebg4w4z-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\gy1bmp6hh1-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\gto01e28id-{0}-493y06b0oq-493y06b0oq.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\zgpvp9oxrk-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\63tk3psudh-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ce8ugv6n64-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\v8cxqn6wdq-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\k7hyiki53d-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\c0ju0vwjic-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\rdekrh8jva-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\hc91mv42s9-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\x0dx6cmqdt-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\0mhruio1pl-{0}-l1e4ka8ihh-l1e4ka8ihh.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\h0axmq0ph1-{0}-fiys9o3a1r-fiys9o3a1r.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\j2qntm1lyp-{0}-q9wpiwz2yt-q9wpiwz2yt.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\uofwc3x8h0-{0}-26dpz2j6td-26dpz2j6td.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\us6zxyf4i8-{0}-d155qmw4en-d155qmw4en.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ztb906mq0y-{0}-3syr3i6nkq-3syr3i6nkq.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\u5ir58smzx-{0}-xe8w7kdjf1-xe8w7kdjf1.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\bw2h227m74-{0}-ia277sb9mq-ia277sb9mq.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\09bdlgtb8n-{0}-6rc4yphg3u-6rc4yphg3u.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\gkr57pd6z8-{0}-gus50xiow7-gus50xiow7.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\0j82ei3157-{0}-byfxa2q433-byfxa2q433.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\nczmrzll9p-{0}-dub3jmfsej-dub3jmfsej.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\gj137bp08o-{0}-793wl5mjvj-793wl5mjvj.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\mvsvz1w4rx-{0}-g0o4588csz-g0o4588csz.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\57nasstpvg-{0}-npai89qr2g-npai89qr2g.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\zjvyv65s7v-{0}-p7rq9v56be-p7rq9v56be.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\hsoqcj6knt-{0}-hoz3n3fble-hoz3n3fble.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\wwl0stqcfy-{0}-q5bu31jsre-q5bu31jsre.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\oxi4b5lua3-{0}-6khq6orp26-6khq6orp26.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\xpfydet9ys-{0}-op2htdhwmk-op2htdhwmk.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\di7xcvxqfl-{0}-5npb2eflvz-5npb2eflvz.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\b5r6aakv6m-{0}-w176c2voxc-w176c2voxc.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\vpmkxo5hxz-{0}-w176c2voxc-w176c2voxc.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\v8bnjuyq2k-{0}-amtrfovbvr-amtrfovbvr.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\z22r8dpp99-{0}-iwrw2mob84-iwrw2mob84.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\xbph3xjun0-{0}-9dpxm548qz-9dpxm548qz.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\yheq0d5tu9-{0}-hvaeszwkne-hvaeszwkne.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\3oqhigl8v5-{0}-kx3cwpk1ir-kx3cwpk1ir.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\klj9o6ur3y-{0}-fvu7mpv3tu-fvu7mpv3tu.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\qn5t8d275o-{0}-5yr1v78l1b-5yr1v78l1b.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\h3fdu1s649-{0}-0kqpqjwhch-0kqpqjwhch.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\cqe2yw0fee-{0}-60cly14dx9-60cly14dx9.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\q6xi64vssf-{0}-7tc8l4n187-7tc8l4n187.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ie8uzcf4qx-{0}-8nme53eake-8nme53eake.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\n67zp89ffi-{0}-4u5wbjocjp-4u5wbjocjp.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\wd29pvwsjp-{0}-0avqq5jqjq-0avqq5jqjq.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\3c5imgu649-{0}-rz1207cl6p-rz1207cl6p.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\wttjknkk4y-{0}-z4np57r40p-z4np57r40p.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\994rkbwku2-{0}-zdybs0gz2x-zdybs0gz2x.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\1w3hxwk72k-{0}-qtng922eca-qtng922eca.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\rzwcrqhh67-{0}-d5fhj7x1da-d5fhj7x1da.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\fr3wwlw678-{0}-04ouavtqae-04ouavtqae.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\q0e5h3hnur-{0}-etzs2n9rmc-etzs2n9rmc.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\gd5yzdrj6z-{0}-qr24nch3d6-qr24nch3d6.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\hlq7905zmh-{0}-4ci4rvdc12-4ci4rvdc12.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\7rt7qh3zao-{0}-lpl8tratio-lpl8tratio.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\wnadejspng-{0}-ypojrgjh6b-ypojrgjh6b.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\av6ij613t5-{0}-4ci4rvdc12-4ci4rvdc12.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\3jl09tcyj1-{0}-jkpbbuxutj-jkpbbuxutj.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\1uceoxm7jj-{0}-4nmkrojrvh-4nmkrojrvh.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\4yc7gcvvk4-{0}-2uz50l53ux-2uz50l53ux.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\uo9q0ac1qo-{0}-l9b6kbh2qk-l9b6kbh2qk.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\9gxdcwemjp-{0}-5asm2znyvh-5asm2znyvh.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\d8y9zphlcd-{0}-7v10ce6pz0-7v10ce6pz0.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\mgvov4738q-{0}-w1hifj9h6x-w1hifj9h6x.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\d6h0majzwz-{0}-2a5arjvktv-2a5arjvktv.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\3vvl6nus0z-{0}-gv9pi29j6k-gv9pi29j6k.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\clkjtgxndy-{0}-z4z4oqd1dn-z4z4oqd1dn.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\8ldmv2rrhb-{0}-f0tc703sj7-f0tc703sj7.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\5tabh207fv-{0}-qi3mvvbyab-qi3mvvbyab.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\daopphopt6-{0}-dksj989yc3-dksj989yc3.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\mg6fujsjrm-{0}-3ctmmvxtq3-3ctmmvxtq3.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\nzzw4mcgta-{0}-vm8vd1igla-vm8vd1igla.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\zz625gfi57-{0}-3bun0x71tx-3bun0x71tx.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\lqn00nqvq1-{0}-57i0u2mj4a-57i0u2mj4a.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\0u7kaw7qww-{0}-6l7eq68hvo-6l7eq68hvo.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\yzv78y7ufm-{0}-k77qcjgko6-k77qcjgko6.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\h7glz33v2z-{0}-1ff6pbdrk1-1ff6pbdrk1.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\h6gv4gu2n0-{0}-60k8738q4o-60k8738q4o.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\55v02j13tk-{0}-tjcbl6mk1g-tjcbl6mk1g.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\oiw1kjci3j-{0}-lfpr6x7jeo-lfpr6x7jeo.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\2316wsk8v6-{0}-uolh8yfloh-uolh8yfloh.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\gze0tn3aez-{0}-lo0zg2sgh1-lo0zg2sgh1.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\61vjv09bvq-{0}-ctt0bfz1w1-ctt0bfz1w1.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ee2zjz3vej-{0}-h2o58nhzl7-h2o58nhzl7.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\hbdb9jcni5-{0}-lpss4lbx5a-lpss4lbx5a.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\6w1qefscfv-{0}-ktchm9ayt0-ktchm9ayt0.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\rrgwihzao3-{0}-9ias62304g-9ias62304g.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\tzhc85gw6q-{0}-c5rt4oww0x-c5rt4oww0x.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\rthshwwip0-{0}-lqxuq6vqzr-lqxuq6vqzr.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ahw1pp9wu6-{0}-6nz2gmhv5l-6nz2gmhv5l.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\8fn0mcwwlb-{0}-hxog6fcyr4-hxog6fcyr4.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\q25gifngri-{0}-lm8dp4lv0w-lm8dp4lv0w.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\s0yns26q27-{0}-jur1xxgpnu-jur1xxgpnu.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\7q1m5dweku-{0}-i60gq3b471-i60gq3b471.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\8n4mfeirnl-{0}-rcmvdw2b9m-rcmvdw2b9m.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\33ycrlnoui-{0}-1u323rh1ss-1u323rh1ss.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ixb8bajnmb-{0}-nns4ip7vt3-nns4ip7vt3.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\vcftvp8mlo-{0}-1bfu7gjct0-1bfu7gjct0.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ko1qncdto2-{0}-omj9vwjuea-omj9vwjuea.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\9utwsw32rp-{0}-y8ce60799y-y8ce60799y.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\6cabtpvgkc-{0}-92z9bhr1g6-92z9bhr1g6.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\81hx1dsu23-{0}-maem8tz1y1-maem8tz1y1.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\qkzqce6gkx-{0}-w8wzccaa9a-w8wzccaa9a.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\smojkykpqy-{0}-1np5r113la-1np5r113la.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\1857jtq5mf-{0}-j23cl28jww-j23cl28jww.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\4g8stn6gqp-{0}-b864n505hv-b864n505hv.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\l5ugs1wy0c-{0}-7nbho4q2kw-7nbho4q2kw.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\hauxeqq4p9-{0}-5waifojbdh-5waifojbdh.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\w86t3s0wu0-{0}-liga2smdmf-liga2smdmf.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\07oiuzcloh-{0}-aylx67k3ya-aylx67k3ya.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\1ej495ej0n-{0}-zrqg1ly84r-zrqg1ly84r.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\silgitkseq-{0}-jziz642yxc-jziz642yxc.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\89i9ju6eyr-{0}-9knvgyrlra-9knvgyrlra.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\1by013n2o8-{0}-ejo39qf9tf-ejo39qf9tf.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ed0co3zdm1-{0}-w19p9kp8sw-w19p9kp8sw.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\sgbk16cs08-{0}-g0v67f5s2t-g0v67f5s2t.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\4n321k1vnc-{0}-nv5794wazo-nv5794wazo.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\3fpx3p0fqj-{0}-clpogu5vne-clpogu5vne.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\30bgizzezz-{0}-yu1hlk89jp-yu1hlk89jp.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\qf7asyaaig-{0}-a6xvyji765-a6xvyji765.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\hi3oll2dv8-{0}-b5hww0ggbw-b5hww0ggbw.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\4f7fe1gi45-{0}-x6xgesmf00-x6xgesmf00.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\zsm59wbzsd-{0}-q5l3le4q4w-q5l3le4q4w.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\b265142s9r-{0}-bc96r9llyp-bc96r9llyp.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\v3va2r1nvg-{0}-nyn0uaethe-nyn0uaethe.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\4rg35og6dg-{0}-cst3vdzi8i-cst3vdzi8i.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\eseinbzh7g-{0}-yr3uq4tf51-yr3uq4tf51.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\r88rr9xqot-{0}-owj5rgtlkz-owj5rgtlkz.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\lhz7huctm1-{0}-4jz0w2b6yn-4jz0w2b6yn.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\b8h2j9h10d-{0}-j11y1djvar-j11y1djvar.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\gb64o3ope7-{0}-c1asqijumw-c1asqijumw.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\932vl6m22e-{0}-vsxm3gpaf6-vsxm3gpaf6.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\vzf8wkwph9-{0}-4w7mwkm63y-4w7mwkm63y.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\cqr2uw9393-{0}-g0116wkmhc-g0116wkmhc.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\hokn7s3vo7-{0}-04uw5mhrac-04uw5mhrac.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\n33uenyiu6-{0}-fdxkfe2l6q-fdxkfe2l6q.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\gqbcqou5jd-{0}-bhlzm56g6a-bhlzm56g6a.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\g6vyvvyak8-{0}-6roh6mmt2o-6roh6mmt2o.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\65d3r5mme1-{0}-jcey8y1gqq-jcey8y1gqq.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\bd72uazu22-{0}-4w2zdmsbpl-4w2zdmsbpl.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\bujqzuy02m-{0}-h7usffn2vc-h7usffn2vc.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\tc5udl1966-{0}-pmh8d94hnh-pmh8d94hnh.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\guj8knnlre-{0}-055odzan2o-055odzan2o.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\sm37u6d030-{0}-6148y5irp3-6148y5irp3.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ukwus4qr9y-{0}-x8vt2qtebv-x8vt2qtebv.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ayjd8bn35v-{0}-syuls632uh-syuls632uh.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\h8dw9ngj7x-{0}-77g1evjc2i-77g1evjc2i.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\c828zb3bf4-{0}-h1geeroize-h1geeroize.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\vuyi79iif4-{0}-xfhqjj3f7r-xfhqjj3f7r.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\vst4ipgp68-{0}-q94mwqk4d0-q94mwqk4d0.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\i9lzdq210i-{0}-osz6sswz4k-osz6sswz4k.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\t6fjqz3c03-{0}-r6spmo8cjm-r6spmo8cjm.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\r7cf4eo8gf-{0}-ls1gpx4gx8-ls1gpx4gx8.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\p9c0pj12ed-{0}-17pujapfcp-17pujapfcp.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\trx6hglvmy-{0}-xv2j6wyybd-xv2j6wyybd.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\gbhm4vxfw1-{0}-0w0am2dyor-0w0am2dyor.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\xr84wu7fzg-{0}-xrtvwltezz-xrtvwltezz.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ytwv9yf68h-{0}-2aq31ju8tf-2aq31ju8tf.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\9rm6j6kjwz-{0}-ldz1us87uw-ldz1us87uw.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\5n906ft4tg-{0}-ev1lyke8mn-ev1lyke8mn.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\x20tc2i4wr-{0}-9uc2rdkn95-9uc2rdkn95.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\2l9ur21p50-{0}-prrm2iit0b-prrm2iit0b.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\8avozpb6fq-{0}-aonkeqtd5m-aonkeqtd5m.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\gqh6s1zj3l-{0}-lu7m4wdamr-lu7m4wdamr.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\qeywvn471g-{0}-ie3haj9si3-ie3haj9si3.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\azv8xuf4jd-{0}-qoz31okhpd-qoz31okhpd.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\hh70ejtnr3-{0}-2ym9zzhula-2ym9zzhula.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\17m9cyoh8q-{0}-1mhglnqr4f-1mhglnqr4f.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\3fb3r2zemw-{0}-x2955abxjv-x2955abxjv.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\f32m2ntsfu-{0}-51zvsgtj4r-51zvsgtj4r.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\hh5v5d1f47-{0}-v4avpatnse-v4avpatnse.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\fvykkpxmfw-{0}-or1ianguiv-or1ianguiv.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\51o33jzw8y-{0}-1g8oohfvfb-1g8oohfvfb.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\pnbfg3rpst-{0}-rrp2yes3yx-rrp2yes3yx.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\672595468z-{0}-smyme69y8l-smyme69y8l.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\z18dksmclg-{0}-le7qn1ks8w-le7qn1ks8w.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\7ta0m4pwsx-{0}-1psedzxyvy-1psedzxyvy.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\8n7b5mqzn0-{0}-oxf1d46092-oxf1d46092.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ient2ewazg-{0}-sx4ujvhc95-sx4ujvhc95.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\x3wwkat3kx-{0}-rfj7vqryno-rfj7vqryno.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\7xp8dy2o6d-{0}-ic7sde8ea1-ic7sde8ea1.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\e7ab4vtrb6-{0}-u1zzzf26r7-u1zzzf26r7.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\x3yanxtywl-{0}-tbnmz6dco5-tbnmz6dco5.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\h9fu3z1lsn-{0}-m9gidf39o9-m9gidf39o9.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ofylutbazi-{0}-qgxvj8x38a-qgxvj8x38a.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ceyvguia1d-{0}-x2ey77ab0i-x2ey77ab0i.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\nhqjb918vx-{0}-uetj6j53ri-uetj6j53ri.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\dk98vmeusq-{0}-2ulas40tya-2ulas40tya.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\euwnm2ue0w-{0}-mjhdnqnz2x-mjhdnqnz2x.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\lx7sf545cy-{0}-g38rxinb1z-g38rxinb1z.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\gwfcmc552k-{0}-kuxlz4b4nd-kuxlz4b4nd.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ca0pfr7e99-{0}-7a3xe5oeqv-7a3xe5oeqv.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\rrb4tozgu2-{0}-7q1jgl0y0v-7q1jgl0y0v.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\jpa6ygpw2a-{0}-arvflyfnzs-arvflyfnzs.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\p6t5mdknbn-{0}-9sxpojx4it-9sxpojx4it.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\jwlnlxmm2l-{0}-lw40dzkqqi-lw40dzkqqi.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\lkwa0dzns8-{0}-4pgst20knc-4pgst20knc.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\y40c3ug8eo-{0}-ooo3j1zg9r-ooo3j1zg9r.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\5l4avas9u2-{0}-8ju3i60fix-8ju3i60fix.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\16b72tugn9-{0}-fu6bet6x4v-fu6bet6x4v.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\scqei7ymxe-{0}-ds069kwhb2-ds069kwhb2.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\upodh3v81d-{0}-o1xwt9t2ea-o1xwt9t2ea.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\tdwre8on4w-{0}-vzhyg2m3i4-vzhyg2m3i4.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\og4uq0g8qp-{0}-cd54x72nqx-cd54x72nqx.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\pdj2oswtlu-{0}-2ak1521il7-2ak1521il7.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\kq6gjb7pw0-{0}-5nmdlpipj2-5nmdlpipj2.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\kuuywh7mhh-{0}-z1ywsx88v6-z1ywsx88v6.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\kaww9g5cwt-{0}-ygsf4wq2w1-ygsf4wq2w1.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\0wtdexl0yn-{0}-hfik73shoh-hfik73shoh.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\inwdgkx1qz-{0}-kj6qnghod7-kj6qnghod7.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\88220okk0s-{0}-kjvumbgzkg-kjvumbgzkg.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\hw3gaee93r-{0}-i2hgl90hiw-i2hgl90hiw.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\yqbtws6c1f-{0}-ndaa1pdk4b-ndaa1pdk4b.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\rncr8vdl6u-{0}-c0911rtwet-c0911rtwet.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\d2dwovbbd2-{0}-gefee4kvks-gefee4kvks.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\qsi8n6azx5-{0}-ev2q2ymf6a-ev2q2ymf6a.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\32f5a1so9h-{0}-gzv7p0oxrt-gzv7p0oxrt.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\6ppguyvbyg-{0}-zag4u9vlvj-zag4u9vlvj.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\rsgxqsehts-{0}-rwm3urey0t-rwm3urey0t.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\d8q2guvw5f-{0}-stweb8hy20-stweb8hy20.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\g75oh5oitq-{0}-i2hgl90hiw-i2hgl90hiw.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\xac10t1agt-{0}-x2ikfdq57u-x2ikfdq57u.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\y9tt5ol0dq-{0}-c0911rtwet-c0911rtwet.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\cx8rkastyy-{0}-cyi1x99uwh-cyi1x99uwh.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\8esruvywdi-{0}-jbvisn2iv1-jbvisn2iv1.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\wu1sfqx20z-{0}-k8q04powl9-k8q04powl9.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\azexvw1p89-{0}-vv3x68qxcv-vv3x68qxcv.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\wgil89aun4-{0}-i8uxjq9ypu-i8uxjq9ypu.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\2lsuf2cnho-{0}-gyzayn9k49-gyzayn9k49.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ey06spntma-{0}-7ptoi7yob8-7ptoi7yob8.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\krdco03bwf-{0}-9t1v4ivwlr-9t1v4ivwlr.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\9ldebi3g9f-{0}-du1eunzuz7-du1eunzuz7.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\j5y0fgm08z-{0}-5oz1qkihmy-5oz1qkihmy.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\479af51x5a-{0}-w7w0lwybe3-w7w0lwybe3.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\xtr4i2tiyy-{0}-r9insv7cyb-r9insv7cyb.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\8l5pp5gd6h-{0}-fvlpci63c8-fvlpci63c8.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\bm4zxcfx6a-{0}-4z3zb4feri-4z3zb4feri.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\m82cqcgw9q-{0}-kdvckvdl0s-kdvckvdl0s.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\4wdoc7ptu4-{0}-d238cgsanl-d238cgsanl.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\nzfvtp9k3f-{0}-i8uxjq9ypu-i8uxjq9ypu.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ps9u9bdebh-{0}-grdie5v0g1-grdie5v0g1.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\uv2bb8q81x-{0}-7ptoi7yob8-7ptoi7yob8.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\nicxxduzpd-{0}-xfli8j9nd0-xfli8j9nd0.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\m2mg7y64bx-{0}-13q2acvnbp-13q2acvnbp.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\263jwxwl4y-{0}-whjmslv45d-whjmslv45d.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ajh8mie9kq-{0}-7sbppctva2-7sbppctva2.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\wvn74uwwrz-{0}-xsevh2111i-xsevh2111i.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\tc5v2oy5a9-{0}-fvlpci63c8-fvlpci63c8.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\uhqa1jlmcn-{0}-0m8a5wjaa7-0m8a5wjaa7.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\1p2rfppjsy-{0}-kdvckvdl0s-kdvckvdl0s.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\4k4z5crheh-{0}-vv3x68qxcv-vv3x68qxcv.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\4z4vra1c0k-{0}-i8uxjq9ypu-i8uxjq9ypu.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\kir79s07rq-{0}-rsrywf16ij-rsrywf16ij.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\ci016mc6jy-{0}-7ptoi7yob8-7ptoi7yob8.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\lt79nrbea1-{0}-qmufek2ovh-qmufek2ovh.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\aydmry90xr-{0}-du1eunzuz7-du1eunzuz7.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\fkvr752eil-{0}-p0ntvco9gh-p0ntvco9gh.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\v00zudqify-{0}-lvrsyn9q52-lvrsyn9q52.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\5byxg40gfb-{0}-310cw1wcui-310cw1wcui.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\lz6rfdhaj5-{0}-fvlpci63c8-fvlpci63c8.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\e2oxdic93z-{0}-mbe3mpjfdr-mbe3mpjfdr.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\s9a6h7my7w-{0}-kdvckvdl0s-kdvckvdl0s.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\v1hyxvf8ew-{0}-d238cgsanl-d238cgsanl.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\g4gixzlje2-{0}-i8uxjq9ypu-i8uxjq9ypu.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\8w3i9tek3b-{0}-q6cxgk4169-q6cxgk4169.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\8h3el4zmfy-{0}-7ptoi7yob8-7ptoi7yob8.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\oqvg90rc1a-{0}-rc4gk7aj5m-rc4gk7aj5m.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\g5flzwf552-{0}-13q2acvnbp-13q2acvnbp.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\fu002hkzfb-{0}-v5nxwj5hn1-v5nxwj5hn1.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\cwjimblz60-{0}-29mv7s79tb-29mv7s79tb.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\24oa5e2nf4-{0}-32d226yawz-32d226yawz.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\1jm5stzk6d-{0}-fvlpci63c8-fvlpci63c8.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\fhrkmsob30-{0}-19rv3hjv3m-19rv3hjv3m.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\3xelm5vimd-{0}-kdvckvdl0s-kdvckvdl0s.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\bszdftf63o-{0}-zafbdq5ugl-zafbdq5ugl.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\y03z1xa2jz-{0}-q6xhuvnm9d-q6xhuvnm9d.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\syyqbe6fgz-{0}-xsjsbo1p2j-xsjsbo1p2j.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\xia2sq1azy-{0}-biu5b5iuog-biu5b5iuog.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\3csx4l85fq-{0}-m0ksaommmi-m0ksaommmi.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\iv7hl8t1ek-{0}-z1dxidpcmm-z1dxidpcmm.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\xxv0i3cgje-{0}-z1dxidpcmm-z1dxidpcmm.gz
+D:\MOM\MOM\obj\Debug\net10.0\staticwebassets.build.json
+D:\MOM\MOM\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\MOM\MOM\obj\Debug\net10.0\staticwebassets.development.json
+D:\MOM\MOM\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\MOM\MOM\obj\Debug\net10.0\swae.build.ex.cache
+D:\MOM\MOM\obj\Debug\net10.0\MOM.dll
+D:\MOM\MOM\obj\Debug\net10.0\refint\MOM.dll
+D:\MOM\MOM\obj\Debug\net10.0\MOM.pdb
+D:\MOM\MOM\obj\Debug\net10.0\MOM.genruntimeconfig.cache
+D:\MOM\MOM\obj\Debug\net10.0\ref\MOM.dll
+D:\MOM\MOM\bin\Debug\net10.0\Azure.Core.dll
+D:\MOM\MOM\bin\Debug\net10.0\Azure.Identity.dll
+D:\MOM\MOM\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\MOM\MOM\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+D:\MOM\MOM\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+D:\MOM\MOM\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\MOM\MOM\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\MOM\MOM\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\MOM\MOM\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\MOM\MOM\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\MOM\MOM\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\MOM\MOM\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\MOM\MOM\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+D:\MOM\MOM\bin\Debug\net10.0\System.ClientModel.dll
+D:\MOM\MOM\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+D:\MOM\MOM\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\MOM\MOM\bin\Debug\net10.0\System.Memory.Data.dll
+D:\MOM\MOM\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+D:\MOM\MOM\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\MOM\MOM\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\MOM\MOM\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\MOM\MOM\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\MOM\MOM\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\MOM\MOM\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\MOM\MOM\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\MOM\MOM\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\MOM\MOM\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\MOM\MOM\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\MOM\MOM\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\MOM\MOM\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\MOM\MOM\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\MOM\MOM\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\MOM\MOM\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\MOM\MOM\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MOM\MOM\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MOM\MOM\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MOM\MOM\obj\Debug\net10.0\MOM.csproj.AssemblyReference.cache
+D:\MOM\MOM\obj\Debug\net10.0\MOM.csproj.Up2Date
+D:\MOM\MOM\obj\Debug\net10.0\compressed\06cozjskh2-{0}-6u1fj17p4w-6u1fj17p4w.gz
+D:\MOM\MOM\obj\Debug\net10.0\compressed\q0q7hmpq79-{0}-1qfwksx379-1qfwksx379.gz
+D:\MOM\MOM\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

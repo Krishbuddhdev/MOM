@@ -1,0 +1,149 @@
+@model MOM.Models.MeetingsModel
+
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    bool isEdit = Model != null && Model.MeetingID > 0;
+}
+
+<link rel="stylesheet" href="~/assets/css/AddEdit.css">
+
+<div class="page-header">
+    <h1 class="page-title">@(isEdit ? "Edit Meeting" : "Schedule New Meeting")</h1>
+    <div class="breadcrumb">
+        <a asp-controller="Home" asp-action="Index"><i class="bi bi-house-door"></i> Home</a>
+        <span>/</span>
+        <a asp-controller="Meeting" asp-action="MeetingList">Meeting</a>
+        <span>/</span>
+        <span>@(isEdit ? "Edit" : "Add New")</span>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <h5 class="card-title">
+            <i class="bi @(isEdit ? "bi-pencil-square" : "bi-calendar-plus")"></i>
+            @(isEdit ? "Update Meeting Details" : "Schedule New Meeting")
+        </h5>
+    </div>
+    <div class="card-body">
+        <div class="info-box">
+            <i class="bi bi-info-circle"></i>
+            <div class="info-box-content">
+                <div class="info-box-title">Quick Tip</div>
+                <div class="info-box-text">Fill in the meeting details below. All fields marked with an asterisk (*) are required.</div>
+            </div>
+        </div>
+
+        <form asp-action="MeetingSave" asp-controller="Meeting" method="post">
+            @Html.AntiForgeryToken()
+            <input type="hidden" asp-for="MeetingID" />
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label asp-for="MeetingTypeID" class="form-label">
+                        <i class="bi bi-tag"></i>
+                        Meeting Type
+                        <span class="required">*</span>
+                    </label>
+                    <div class="input-group">
+                        <select asp-for="MeetingTypeID" class="form-select form-control" asp-items="@(ViewBag.MeetingTypeList as IEnumerable<SelectListItem>)">
+                            <option value="">-- Select Meeting Type --</option>
+                        </select>
+                    </div>
+                    <span asp-validation-for="MeetingTypeID" class="text-danger"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="DepartmentID" class="form-label">
+                        <i class="bi bi-building"></i>
+                        Department
+                        <span class="required">*</span>
+                    </label>
+                    <div class="input-group">
+                        <select asp-for="DepartmentID" class="form-select form-control" asp-items="@(ViewBag.DepartmentList as IEnumerable<SelectListItem>)">
+                            <option value="">-- Select Department --</option>
+                        </select>
+                    </div>
+                    <span asp-validation-for="DepartmentID" class="text-danger"></span>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label asp-for="MeetingVenueID" class="form-label">
+                        <i class="bi bi-geo-alt"></i>
+                        Venue
+                        <span class="required">*</span>
+                    </label>
+                    <div class="input-group">
+                        <select asp-for="MeetingVenueID" class="form-select form-control" asp-items="@(ViewBag.VenueList as IEnumerable<SelectListItem>)">
+                            <option value="">-- Select Venue --</option>
+                        </select>
+                    </div>
+                    <span asp-validation-for="MeetingVenueID" class="text-danger"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="MeetingDate" class="form-label">
+                        <i class="bi bi-calendar-event"></i>
+                        Meeting Date & Time
+                        <span class="required">*</span>
+                    </label>
+                    <div class="input-group">
+                        <i class="bi bi-calendar-event input-icon"></i>
+                        <input asp-for="MeetingDate" type="datetime-local" class="form-control" />
+                    </div>
+                    <span asp-validation-for="MeetingDate" class="text-danger"></span>
+                </div>
+            </div>
+
+            <!-- Description -->
+            <div class="form-group">
+                <label asp-for="MeetingDescription" class="form-label">
+                    <i class="bi bi-card-text"></i>
+                    Meeting Description / Agenda
+                </label>
+                <div class="input-group">
+                    <i class="bi bi-card-text input-icon"></i>
+                    <textarea asp-for="MeetingDescription" class="form-control" rows="4" placeholder="Enter meeting description and agenda" style="resize: vertical; min-height: 100px;"></textarea>
+                </div>
+                <span asp-validation-for="MeetingDescription" class="text-danger"></span>
+            </div>
+
+            <!-- Form Actions -->
+            <div class="form-actions">
+                <a class="btn btn-outline" asp-controller="Meeting" asp-action="MeetingList">
+                    <i class="bi bi-arrow-left"></i>
+                    Back to List
+                </a>
+                <button type="reset" class="btn btn-secondary">
+                    <i class="bi bi-arrow-clockwise"></i>
+                    Reset Form
+                </button>
+                <button type="submit" class="btn btn-primary">
+                    <i class="bi bi-check-circle"></i>
+                    @(isEdit ? "Update Meeting" : "Schedule Meeting")
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+    
+    <script>
+        // Auto-resize textarea
+        document.querySelectorAll('textarea').forEach(textarea => {
+            textarea.addEventListener('input', function() {
+                this.style.height = 'auto';
+                this.style.height = this.scrollHeight + 'px';
+            });
+            // Initial resize if content exists
+            if (textarea.value) {
+                textarea.style.height = textarea.scrollHeight + 'px';
+            }
+        });
+    </script>
+}

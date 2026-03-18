@@ -1,0 +1,201 @@
+﻿@model MOM.Models.MeetingMemberModel
+
+<link rel="stylesheet" href="~/assets/css/AddEdit.css" />
+
+<!-- Page Header -->
+<div class="page-header">
+    <h1 class="page-title">@(Model.MeetingMemberID > 0 ? "Edit Participant" : "Add New Participant")</h1>
+    <div class="breadcrumb">
+        <a asp-controller="Home" asp-action="Index">
+            <i class="bi bi-house-door"></i> Home
+        </a>
+        <span>/</span>
+        <a asp-controller="MeetingMember" asp-action="MeetingMembersList">
+            Meeting Member
+        </a>
+        <span>/</span>
+        <span>@(Model.MeetingMemberID > 0 ? "Edit" : "Add New")</span>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <h5 class="card-title">
+            <i class="bi bi-person-plus-fill"></i>
+            Participant Information
+        </h5>
+    </div>
+
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success m-3">@TempData["SuccessMessage"]</div>
+    }
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger m-3">@TempData["ErrorMessage"]</div>
+    }
+
+    <div class="card-body">
+        <div class="info-box">
+            <i class="bi bi-info-circle"></i>
+            <div class="info-box-content">
+                <div class="info-box-title">Quick Tip</div>
+                <div class="info-box-text">
+                    Select a meeting and a staff member to register their attendance and remarks.
+                </div>
+            </div>
+        </div>
+
+        <form asp-action="MeetingMembersSave" asp-controller="MeetingMember" method="post">
+            @Html.AntiForgeryToken()
+            <input type="hidden" asp-for="MeetingMemberID" />
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="row">
+                <!-- Meeting Selection -->
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label asp-for="MeetingID" class="form-label">
+                            <i class="bi bi-calendar-event"></i>
+                            Select Meeting
+                            <span class="required">*</span>
+                        </label>
+                        <div class="input-group">
+                            <select asp-for="MeetingID" class="form-select" asp-items="@(ViewBag.MeetingList as List<SelectListItem>)">
+                                <option value="">-- Choose Meeting --</option>
+                            </select>
+                        </div>
+                        <span asp-validation-for="MeetingID" class="text-danger"></span>
+                    </div>
+                </div>
+
+                <!-- Staff Selection -->
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label asp-for="StaffID" class="form-label">
+                            <i class="bi bi-person-badge"></i>
+                            Staff Member
+                            <span class="required">*</span>
+                        </label>
+                        <div class="input-group">
+                            <select asp-for="StaffID" class="form-select" asp-items="@(ViewBag.StaffList as List<SelectListItem>)">
+                                <option value="">-- Choose Staff --</option>
+                            </select>
+                        </div>
+                        <span asp-validation-for="StaffID" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Attendance Toggle -->
+            <div class="form-group mt-3">
+                <label class="form-label d-block mb-3">Attendance Status</label>
+                <div class="attendance-toggle-card">
+                    <div class="form-check form-switch custom-switch">
+                        <input asp-for="IsPresent" class="form-check-input" type="checkbox" id="isPresentSwitch">
+                        <label class="form-check-label" for="isPresentSwitch">
+                            <span id="presenceLabel">@(Model.IsPresent ? "Present" : "Absent")</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Remarks -->
+            <div class="form-group mt-4">
+                <label asp-for="Remarks" class="form-label">
+                    <i class="bi bi-card-text"></i>
+                    Remarks / Notes
+                </label>
+                <textarea asp-for="Remarks"
+                          class="form-control"
+                          rows="4"
+                          placeholder="Add any specific notes or observations..."
+                          style="resize: vertical; min-height: 100px;">
+                </textarea>
+                <span asp-validation-for="Remarks" class="text-danger"></span>
+            </div>
+
+            <!-- Buttons -->
+            <div class="form-actions mt-5">
+                <a class="btn btn-outline"
+                   asp-controller="MeetingMember"
+                   asp-action="MeetingMembersList">
+                   <i class="bi bi-arrow-left"></i>
+                    Back to List
+                </a>
+
+                <button type="reset" class="btn btn-secondary">
+                    <i class="bi bi-arrow-clockwise"></i>
+                    Reset
+                </button>
+
+                <button type="submit" class="btn btn-success">
+                    <i class="bi bi-check-circle"></i>
+                    @(Model.MeetingMemberID > 0 ? "Update Member" : "Save Member")
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<style>
+    .attendance-toggle-card {
+        background: rgba(255, 255, 255, 0.05);
+        padding: 15px 25px;
+        border-radius: 15px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        display: inline-block;
+    }
+
+    .custom-switch {
+        padding-left: 3.5rem;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .custom-switch .form-check-input {
+        width: 3.5rem;
+        height: 1.75rem;
+        margin-left: -3.5rem;
+        cursor: pointer;
+    }
+
+    .custom-switch .form-check-input:checked {
+        background-color: #4facfe;
+        border-color: #4facfe;
+    }
+
+    .custom-switch .form-check-label {
+        font-weight: 600;
+        cursor: pointer;
+        color: var(--text-primary);
+    }
+</style>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        // Presence label toggle
+        const switchInput = document.getElementById('isPresentSwitch');
+        const labelText = document.getElementById('presenceLabel');
+        
+        if (switchInput) {
+            switchInput.addEventListener('change', function() {
+                labelText.textContent = this.checked ? 'Present' : 'Absent';
+                labelText.style.color = this.checked ? '#4facfe' : '#ff6b6b';
+            });
+            // Initial color
+            labelText.style.color = switchInput.checked ? '#4facfe' : '#ff6b6b';
+        }
+
+        // Form validation feedback
+        document.querySelectorAll('.form-control, .form-select').forEach(input => {
+            input.addEventListener('blur', function() {
+                if (this.value.trim() !== '') {
+                    this.style.borderColor = 'rgba(79, 172, 254, 0.5)';
+                }
+            });
+        });
+    </script>
+}

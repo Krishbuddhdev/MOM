@@ -1,0 +1,173 @@
+@model MOM.Models.StaffModel
+
+<link rel="stylesheet" href="~/assets/css/AddEdit.css">
+
+<!-- Main Content -->
+<div class="page-header">
+    <h1 class="page-title">Add New Staff Members</h1>
+    <div class="breadcrumb">
+        <a asp-controller="Home" asp-action="Index"><i class="bi bi-house-door"></i> Home</a>
+        <span>/</span>
+        <a asp-controller="Staff" asp-action="StaffList">Staff</a>
+        <span>/</span>
+        <span>Add New</span>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <h5 class="card-title">
+            <i class="bi bi-person-plus"></i>
+            Add New Staff Members
+        </h5>
+    </div>
+    <div class="card-body">
+        <div class="info-box">
+            <i class="bi bi-info-circle"></i>
+            <div class="info-box-content">
+                <div class="info-box-title">Quick Tip</div>
+                <div class="info-box-text">Fill new staff member details below. All fields marked with an asterisk (*) are required.</div>
+            </div>
+        </div>
+
+        @if (TempData["ErrorMessage"] != null)
+        {
+            <div class="alert alert-danger">
+                @TempData["ErrorMessage"]
+            </div>
+        }
+
+        <form asp-action="StaffSave" asp-controller="Staff" method="post">
+            @Html.AntiForgeryToken()
+            <input type="hidden" asp-for="StaffID" />
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label asp-for="StaffName" class="form-label">
+                        <i class="bi bi-person"></i>
+                        Staff Name
+                        <span class="required">*</span>
+                    </label>
+                    <div class="input-group">
+                        <i class="bi bi-person input-icon"></i>
+                        <input asp-for="StaffName" type="text" class="form-control" placeholder="Enter staff name">
+                    </div>
+                    <span asp-validation-for="StaffName" class="text-danger"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="DepartmentID" class="form-label">
+                        <i class="bi bi-building"></i>
+                        Department
+                        <span class="required">*</span>
+                    </label>
+                    <div class="input-group">
+                        <select asp-for="DepartmentID" class="form-select form-control" asp-items="@(ViewBag.DepartmentList as IEnumerable<SelectListItem>)">
+                            <option value="">-- Select Department --</option>
+                        </select>
+                    </div>
+                    <span asp-validation-for="DepartmentID" class="text-danger"></span>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label asp-for="EmailAddress" class="form-label">
+                        <i class="bi bi-envelope"></i>
+                        Email Address
+                        <span class="required">*</span>
+                    </label>
+                    <div class="input-group">
+                        <i class="bi bi-envelope input-icon"></i>
+                        <input asp-for="EmailAddress" type="email" class="form-control" placeholder="Enter email address">
+                    </div>
+                    <span asp-validation-for="EmailAddress" class="text-danger"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="MobileNo" class="form-label">
+                        <i class="bi bi-phone"></i>
+                        Mobile Number
+                        <span class="required">*</span>
+                    </label>
+                    <div class="input-group">
+                        <i class="bi bi-phone input-icon"></i>
+                        <input asp-for="MobileNo" type="tel" class="form-control" placeholder="Enter mobile number">
+                    </div>
+                    <span asp-validation-for="MobileNo" class="text-danger"></span>
+                    <small class="form-text">e.g., 9876543210 (10 digits)</small>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label asp-for="Password" class="form-label">
+                        <i class="bi bi-lock"></i>
+                        Password
+                        <span class="required">*</span>
+                    </label>
+                    <div class="input-group">
+                        <i class="bi bi-lock input-icon"></i>
+                        <input asp-for="Password" type="password" class="form-control" placeholder="Enter password">
+                    </div>
+                    <span asp-validation-for="Password" class="text-danger"></span>
+                    <small class="form-text">Minimum 6 characters</small>
+                </div>
+            </div>
+
+            <!-- Remarks -->
+            <div class="form-group">
+                <label asp-for="Remarks" class="form-label">
+                    <i class="bi bi-card-text"></i>
+                    Remark
+                </label>
+                <div class="input-group">
+                    <i class="bi bi-card-text input-icon"></i>
+                    <textarea asp-for="Remarks" class="form-control" rows="4" placeholder="Enter any additional remarks or description" style="resize: vertical; min-height: 100px;"></textarea>
+                </div>
+                <span asp-validation-for="Remarks" class="text-danger"></span>
+            </div>
+
+            <!-- Form Actions -->
+            <div class="form-actions">
+                <a class="btn btn-outline" asp-controller="Staff" asp-action="StaffList">
+                    <i class="bi bi-arrow-left"></i>
+                    Back to List
+                </a>
+                <button type="reset" class="btn btn-secondary">
+                    <i class="bi bi-arrow-clockwise"></i>
+                    Reset Form
+                </button>
+                <button type="submit" class="btn btn-primary">
+                    <i class="bi bi-check-circle"></i>
+                    @(Model?.StaffID > 0 ? "Update Staff" : "Create Staff")
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.5/jquery.validate.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validation-unobtrusive/4.0.0/jquery.validate.unobtrusive.min.js"></script>
+
+    <script>
+        // Form validation visual feedback
+        document.querySelectorAll('.form-control').forEach(input => {
+            input.addEventListener('blur', function() {
+                if (this.value && this.value.trim() !== '') {
+                    this.style.borderColor = 'rgba(79, 172, 254, 0.5)';
+                }
+            });
+        });
+
+        // Auto-resize textarea
+        document.querySelectorAll('textarea').forEach(textarea => {
+            textarea.addEventListener('input', function() {
+                this.style.height = 'auto';
+                this.style.height = this.scrollHeight + 'px';
+            });
+        });
+    </script>
+}
