@@ -1673,4 +1673,13 @@ D:\MOM\MOM\obj\Debug\net10.0\MOM.csproj.AssemblyReference.cache
 D:\MOM\MOM\obj\Debug\net10.0\MOM.csproj.Up2Date
 D:\MOM\MOM\obj\Debug\net10.0\compressed\06cozjskh2-{0}-6u1fj17p4w-6u1fj17p4w.gz
 D:\MOM\MOM\obj\Debug\net10.0\compressed\q0q7hmpq79-{0}-1qfwksx379-1qfwksx379.gz
+D:\MOM\MOM\obj\Debug\net10.0\MOM.sourcelink.json
+d:\MOM\MOM\bin\Debug\net10.0\ClosedXML.dll
+d:\MOM\MOM\bin\Debug\net10.0\ClosedXML.Parser.dll
+d:\MOM\MOM\bin\Debug\net10.0\DocumentFormat.OpenXml.dll
+d:\MOM\MOM\bin\Debug\net10.0\DocumentFormat.OpenXml.Framework.dll
+d:\MOM\MOM\bin\Debug\net10.0\ExcelNumberFormat.dll
+d:\MOM\MOM\bin\Debug\net10.0\RBush.dll
+d:\MOM\MOM\bin\Debug\net10.0\SixLabors.Fonts.dll
+d:\MOM\MOM\bin\Debug\net10.0\System.IO.Packaging.dll
 D:\MOM\MOM\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

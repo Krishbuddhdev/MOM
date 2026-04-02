@@ -1,4 +1,4 @@
-﻿@model List<MOM.Models.MeetingVenueModel>
+@model List<MOM.Models.MeetingVenueModel>
 
 <style>
     :root {
@@ -164,6 +164,24 @@
         border: 1px solid var(--border-color);
     }
 
+    .btn-clear:hover {
+        background: var(--hover-bg);
+        color: var(--text-primary);
+    }
+
+    .btn-export {
+        background: rgba(79, 172, 254, 0.1);
+        color: #4facfe;
+        border: 1px solid rgba(79, 172, 254, 0.3);
+    }
+
+    .btn-export:hover {
+        background: rgba(79, 172, 254, 0.2);
+        color: #00f2fe;
+        border-color: #4facfe;
+        transform: translateY(-2px);
+    }
+
     .btn-primary {
         background: var(--primary-gradient);
         color: white;
@@ -317,25 +335,29 @@
         </div>
     </div>
 
-    <!-- Action Bar -->
     <div class="action-bar">
-        <div class="search-container">
+        <form method="post" asp-action="MeetingVenueList" asp-controller="MeetingVenue" class="search-container">
             <div class="search-box">
                 <i class="bi bi-search search-icon"></i>
-                <input type="text" placeholder="Search venues..." id="searchInput">
+                <input type="text" name="SearchText" id="SearchText" 
+                       placeholder="Search venues..." value="@ViewBag.SearchText">
             </div>
-            <button class="btn btn-search" onclick="searchVenues()">
+            <button type="submit" class="btn btn-search">
                 Search
             </button>
-            <button class="btn btn-clear" onclick="clearSearch()">
+            <a href="@Url.Action("MeetingVenueList", "MeetingVenue")" class="btn btn-clear">
                 Clear
-            </button>
-        </div>
+            </a>
+        </form>
         <div class="action-buttons">
             <a class="btn btn-primary" asp-controller="MeetingVenue" asp-action="MeetingVenueAddEdit">
                 <i class="bi bi-geo-alt-fill"></i>
                 Add Venue
             </a>
+            <button class="btn btn-export" onclick="exportToExcel()">
+                <i class="bi bi-file-earmark-excel"></i>
+                Export
+            </button>
         </div>
         <div class="total-count">
             Total Venues: <strong>@(Model != null ? Model.Count() : 0)</strong>
@@ -417,30 +439,12 @@
 </div>
 
 <script>
-    function searchVenues() {
-        const searchTerm = document.getElementById('searchInput').value.toLowerCase();
-        const rows = document.querySelectorAll('tbody tr');
-
-        rows.forEach(row => {
-            const nameElement = row.querySelector('.venue-name');
-            if (nameElement) {
-                const name = nameElement.textContent.toLowerCase();
-                if (name.includes(searchTerm)) {
-                    row.style.display = '';
-                } else {
-                    row.style.display = 'none';
-                }
-            }
-        });
-    }
-
-    document.getElementById('searchInput').addEventListener('input', searchVenues);
-
-    function clearSearch() {
-        document.getElementById('searchInput').value = '';
-        const rows = document.querySelectorAll('tbody tr');
-        rows.forEach(row => {
-            row.style.display = '';
-        });
+    function exportToExcel() {
+        var searchText = document.getElementById("SearchText").value;
+        var url = '@Url.Action("ExportMeetingVenuesToExcel", "MeetingVenue")';
+        if (searchText) {
+            url += '?searchText=' + encodeURIComponent(searchText);
+        }
+        window.location.href = url;
     }
 </script>

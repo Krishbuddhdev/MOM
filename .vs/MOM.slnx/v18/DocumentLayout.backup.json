@@ -3,6 +3,26 @@
   "WorkspaceRootPath": "D:\\MOM\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|d:\\mom\\mom\\models\\departmentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|solutionrelative:mom\\models\\departmentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|d:\\mom\\mom\\controllers\\meetingmembercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|solutionrelative:mom\\controllers\\meetingmembercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|d:\\mom\\mom\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|solutionrelative:mom\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|d:\\mom\\mom\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|solutionrelative:mom\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|d:\\mom\\mom\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|solutionrelative:mom\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|d:\\mom\\mom\\views\\department\\departmentlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|solutionrelative:mom\\views\\department\\departmentlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -13,10 +33,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|d:\\mom\\mom\\controllers\\meetingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|solutionrelative:mom\\controllers\\meetingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|d:\\mom\\mom\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|solutionrelative:mom\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|d:\\mom\\mom\\views\\staff\\stafflist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -71,28 +87,12 @@
       "RelativeMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|solutionrelative:mom\\controllers\\meetingtypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|d:\\mom\\mom\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|solutionrelative:mom\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|d:\\mom\\mom\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|solutionrelative:mom\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|d:\\mom\\mom\\models\\departmentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|solutionrelative:mom\\models\\departmentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|d:\\mom\\mom\\views\\meetingmember\\meetingmembersaddedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|solutionrelative:mom\\views\\meetingmember\\meetingmembersaddedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|d:\\mom\\mom\\views\\meetingtype\\meetingtypeaddedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|solutionrelative:mom\\views\\meetingtype\\meetingtypeaddedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|d:\\mom\\mom\\controllers\\meetingmembercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|solutionrelative:mom\\controllers\\meetingmembercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{089DA721-8327-7DC8-9AC8-9976679EE0B3}|MOM\\MOM.csproj|d:\\mom\\mom\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -134,228 +134,23 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "StaffList.cshtml",
-              "DocumentMoniker": "D:\\MOM\\MOM\\Views\\Staff\\StaffList.cshtml",
-              "RelativeDocumentMoniker": "MOM\\Views\\Staff\\StaffList.cshtml",
-              "ToolTip": "D:\\MOM\\MOM\\Views\\Staff\\StaffList.cshtml",
-              "RelativeToolTip": "MOM\\Views\\Staff\\StaffList.cshtml",
-              "ViewState": "AgIAANYBAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-27T05:18:39.429Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "MeetingAddEdit.cshtml",
-              "DocumentMoniker": "D:\\MOM\\MOM\\Views\\Meeting\\MeetingAddEdit.cshtml",
-              "RelativeDocumentMoniker": "MOM\\Views\\Meeting\\MeetingAddEdit.cshtml",
-              "ToolTip": "D:\\MOM\\MOM\\Views\\Meeting\\MeetingAddEdit.cshtml",
-              "RelativeToolTip": "MOM\\Views\\Meeting\\MeetingAddEdit.cshtml",
-              "ViewState": "AgIAAJQAAAAAAAAAAAAowK0AAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-27T05:22:26.427Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\MOM\\MOM\\Program.cs",
-              "RelativeDocumentMoniker": "MOM\\Program.cs",
-              "ToolTip": "D:\\MOM\\MOM\\Program.cs",
-              "RelativeToolTip": "MOM\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T04:41:35.494Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "StaffController.cs",
-              "DocumentMoniker": "D:\\MOM\\MOM\\Controllers\\StaffController.cs",
-              "RelativeDocumentMoniker": "MOM\\Controllers\\StaffController.cs",
-              "ToolTip": "D:\\MOM\\MOM\\Controllers\\StaffController.cs",
-              "RelativeToolTip": "MOM\\Controllers\\StaffController.cs",
-              "ViewState": "AgIAAHQAAAAAAAAAAAAgwEEAAAA+AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-27T05:17:44.42Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "MeetingController.cs",
-              "DocumentMoniker": "D:\\MOM\\MOM\\Controllers\\MeetingController.cs",
-              "RelativeDocumentMoniker": "MOM\\Controllers\\MeetingController.cs",
-              "ToolTip": "D:\\MOM\\MOM\\Controllers\\MeetingController.cs",
-              "RelativeToolTip": "MOM\\Controllers\\MeetingController.cs",
-              "ViewState": "AgIAAO4AAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-27T05:20:56.35Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "DepartmentList.cshtml",
-              "DocumentMoniker": "D:\\MOM\\MOM\\Views\\Department\\DepartmentList.cshtml",
-              "RelativeDocumentMoniker": "MOM\\Views\\Department\\DepartmentList.cshtml",
-              "ToolTip": "D:\\MOM\\MOM\\Views\\Department\\DepartmentList.cshtml",
-              "RelativeToolTip": "MOM\\Views\\Department\\DepartmentList.cshtml",
-              "ViewState": "AgIAAC8CAAAAAAAAAAAAAEECAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-27T05:11:19.371Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
               "Title": "HomeController.cs",
               "DocumentMoniker": "D:\\MOM\\MOM\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "MOM\\Controllers\\HomeController.cs",
               "ToolTip": "D:\\MOM\\MOM\\Controllers\\HomeController.cs",
               "RelativeToolTip": "MOM\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-10T07:19:39.765Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "MeetingVenueController.cs",
-              "DocumentMoniker": "D:\\MOM\\MOM\\Controllers\\MeetingVenueController.cs",
-              "RelativeDocumentMoniker": "MOM\\Controllers\\MeetingVenueController.cs",
-              "ToolTip": "D:\\MOM\\MOM\\Controllers\\MeetingVenueController.cs",
-              "RelativeToolTip": "MOM\\Controllers\\MeetingVenueController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJAAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-17T07:49:09.629Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "MeetingVenueList.cshtml",
-              "DocumentMoniker": "D:\\MOM\\MOM\\Views\\MeetingVenue\\MeetingVenueList.cshtml",
-              "RelativeDocumentMoniker": "MOM\\Views\\MeetingVenue\\MeetingVenueList.cshtml",
-              "ToolTip": "D:\\MOM\\MOM\\Views\\MeetingVenue\\MeetingVenueList.cshtml",
-              "RelativeToolTip": "MOM\\Views\\MeetingVenue\\MeetingVenueList.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-18T07:34:06.09Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "MeetingTypeController.cs",
-              "DocumentMoniker": "D:\\MOM\\MOM\\Controllers\\MeetingTypeController.cs",
-              "RelativeDocumentMoniker": "MOM\\Controllers\\MeetingTypeController.cs",
-              "ToolTip": "D:\\MOM\\MOM\\Controllers\\MeetingTypeController.cs",
-              "RelativeToolTip": "MOM\\Controllers\\MeetingTypeController.cs",
-              "ViewState": "AgIAAIIAAAAAAAAAAAAkwJIAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-17T02:54:42.78Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "StaffAddEdit.cshtml",
-              "DocumentMoniker": "D:\\MOM\\MOM\\Views\\Staff\\StaffAddEdit.cshtml",
-              "RelativeDocumentMoniker": "MOM\\Views\\Staff\\StaffAddEdit.cshtml",
-              "ToolTip": "D:\\MOM\\MOM\\Views\\Staff\\StaffAddEdit.cshtml",
-              "RelativeToolTip": "MOM\\Views\\Staff\\StaffAddEdit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAIwKwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-27T05:18:59.152Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "D:\\MOM\\MOM\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "MOM\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "D:\\MOM\\MOM\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "MOM\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-27T04:32:02.072Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "MeetingList.cshtml",
-              "DocumentMoniker": "D:\\MOM\\MOM\\Views\\Meeting\\MeetingList.cshtml",
-              "RelativeDocumentMoniker": "MOM\\Views\\Meeting\\MeetingList.cshtml",
-              "ToolTip": "D:\\MOM\\MOM\\Views\\Meeting\\MeetingList.cshtml",
-              "RelativeToolTip": "MOM\\Views\\Meeting\\MeetingList.cshtml",
-              "ViewState": "AgIAALYCAAAAAAAAAAAowM8CAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-27T05:22:09.663Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "MeetingsModel.cs",
-              "DocumentMoniker": "D:\\MOM\\MOM\\Models\\MeetingsModel.cs",
-              "RelativeDocumentMoniker": "MOM\\Models\\MeetingsModel.cs",
-              "ToolTip": "D:\\MOM\\MOM\\Models\\MeetingsModel.cs",
-              "RelativeToolTip": "MOM\\Models\\MeetingsModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-03T02:30:34.891Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "DepartmentController.cs",
-              "DocumentMoniker": "D:\\MOM\\MOM\\Controllers\\DepartmentController.cs",
-              "RelativeDocumentMoniker": "MOM\\Controllers\\DepartmentController.cs",
-              "ToolTip": "D:\\MOM\\MOM\\Controllers\\DepartmentController.cs",
-              "RelativeToolTip": "MOM\\Controllers\\DepartmentController.cs",
-              "ViewState": "AgIAAE0AAAAAAAAAAAAtwFoAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T16:54:42.48Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "StaffModel.cs",
-              "DocumentMoniker": "D:\\MOM\\MOM\\Models\\StaffModel.cs",
-              "RelativeDocumentMoniker": "MOM\\Models\\StaffModel.cs",
-              "ToolTip": "D:\\MOM\\MOM\\Models\\StaffModel.cs",
-              "RelativeToolTip": "MOM\\Models\\StaffModel.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAowCsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-03T02:22:03.791Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "DepartmentAddEdit.cshtml",
-              "DocumentMoniker": "D:\\MOM\\MOM\\Views\\Department\\DepartmentAddEdit.cshtml",
-              "RelativeDocumentMoniker": "MOM\\Views\\Department\\DepartmentAddEdit.cshtml",
-              "ToolTip": "D:\\MOM\\MOM\\Views\\Department\\DepartmentAddEdit.cshtml",
-              "RelativeToolTip": "MOM\\Views\\Department\\DepartmentAddEdit.cshtml",
-              "ViewState": "AgIAAHMAAAAAAAAAAAAAAHYAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-30T07:21:32.073Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "MeetingTypeList.cshtml",
-              "DocumentMoniker": "D:\\MOM\\MOM\\Views\\MeetingType\\MeetingTypeList.cshtml",
-              "RelativeDocumentMoniker": "MOM\\Views\\MeetingType\\MeetingTypeList.cshtml",
-              "ToolTip": "D:\\MOM\\MOM\\Views\\MeetingType\\MeetingTypeList.cshtml",
-              "RelativeToolTip": "MOM\\Views\\MeetingType\\MeetingTypeList.cshtml",
-              "ViewState": "AgIAAJ0BAAAAAAAAAAAAAMABAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-27T04:59:41.051Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 4,
               "Title": "AccountController.cs",
               "DocumentMoniker": "D:\\MOM\\MOM\\Controllers\\AccountController.cs",
               "RelativeDocumentMoniker": "MOM\\Controllers\\AccountController.cs",
@@ -367,19 +162,236 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 3,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "D:\\MOM\\MOM\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "MOM\\Controllers\\DepartmentController.cs",
+              "ToolTip": "D:\\MOM\\MOM\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "MOM\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA4wHQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T16:54:42.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MeetingMemberController.cs",
+              "DocumentMoniker": "D:\\MOM\\MOM\\Controllers\\MeetingMemberController.cs",
+              "RelativeDocumentMoniker": "MOM\\Controllers\\MeetingMemberController.cs",
+              "ToolTip": "D:\\MOM\\MOM\\Controllers\\MeetingMemberController.cs",
+              "RelativeToolTip": "MOM\\Controllers\\MeetingMemberController.cs",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAuwAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:22:48.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "DepartmentModel.cs",
               "DocumentMoniker": "D:\\MOM\\MOM\\Models\\DepartmentModel.cs",
               "RelativeDocumentMoniker": "MOM\\Models\\DepartmentModel.cs",
               "ToolTip": "D:\\MOM\\MOM\\Models\\DepartmentModel.cs",
               "RelativeToolTip": "MOM\\Models\\DepartmentModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAAAgAAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-11T07:59:36.59Z"
+              "WhenOpened": "2026-02-11T07:59:36.59Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 5,
+              "Title": "DepartmentList.cshtml",
+              "DocumentMoniker": "D:\\MOM\\MOM\\Views\\Department\\DepartmentList.cshtml",
+              "RelativeDocumentMoniker": "MOM\\Views\\Department\\DepartmentList.cshtml",
+              "ToolTip": "D:\\MOM\\MOM\\Views\\Department\\DepartmentList.cshtml",
+              "RelativeToolTip": "MOM\\Views\\Department\\DepartmentList.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAG4CAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T05:11:19.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MeetingController.cs",
+              "DocumentMoniker": "D:\\MOM\\MOM\\Controllers\\MeetingController.cs",
+              "RelativeDocumentMoniker": "MOM\\Controllers\\MeetingController.cs",
+              "ToolTip": "D:\\MOM\\MOM\\Controllers\\MeetingController.cs",
+              "RelativeToolTip": "MOM\\Controllers\\MeetingController.cs",
+              "ViewState": "AgIAAO4AAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:20:56.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StaffController.cs",
+              "DocumentMoniker": "D:\\MOM\\MOM\\Controllers\\StaffController.cs",
+              "RelativeDocumentMoniker": "MOM\\Controllers\\StaffController.cs",
+              "ToolTip": "D:\\MOM\\MOM\\Controllers\\StaffController.cs",
+              "RelativeToolTip": "MOM\\Controllers\\StaffController.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAgwEEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:17:44.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MOM\\MOM\\Program.cs",
+              "RelativeDocumentMoniker": "MOM\\Program.cs",
+              "ToolTip": "D:\\MOM\\MOM\\Program.cs",
+              "RelativeToolTip": "MOM\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T04:41:35.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MeetingAddEdit.cshtml",
+              "DocumentMoniker": "D:\\MOM\\MOM\\Views\\Meeting\\MeetingAddEdit.cshtml",
+              "RelativeDocumentMoniker": "MOM\\Views\\Meeting\\MeetingAddEdit.cshtml",
+              "ToolTip": "D:\\MOM\\MOM\\Views\\Meeting\\MeetingAddEdit.cshtml",
+              "RelativeToolTip": "MOM\\Views\\Meeting\\MeetingAddEdit.cshtml",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAowK0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T05:22:26.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StaffList.cshtml",
+              "DocumentMoniker": "D:\\MOM\\MOM\\Views\\Staff\\StaffList.cshtml",
+              "RelativeDocumentMoniker": "MOM\\Views\\Staff\\StaffList.cshtml",
+              "ToolTip": "D:\\MOM\\MOM\\Views\\Staff\\StaffList.cshtml",
+              "RelativeToolTip": "MOM\\Views\\Staff\\StaffList.cshtml",
+              "ViewState": "AgIAANYBAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T05:18:39.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MeetingVenueController.cs",
+              "DocumentMoniker": "D:\\MOM\\MOM\\Controllers\\MeetingVenueController.cs",
+              "RelativeDocumentMoniker": "MOM\\Controllers\\MeetingVenueController.cs",
+              "ToolTip": "D:\\MOM\\MOM\\Controllers\\MeetingVenueController.cs",
+              "RelativeToolTip": "MOM\\Controllers\\MeetingVenueController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T07:49:09.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MeetingVenueList.cshtml",
+              "DocumentMoniker": "D:\\MOM\\MOM\\Views\\MeetingVenue\\MeetingVenueList.cshtml",
+              "RelativeDocumentMoniker": "MOM\\Views\\MeetingVenue\\MeetingVenueList.cshtml",
+              "ToolTip": "D:\\MOM\\MOM\\Views\\MeetingVenue\\MeetingVenueList.cshtml",
+              "RelativeToolTip": "MOM\\Views\\MeetingVenue\\MeetingVenueList.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-18T07:34:06.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MeetingTypeController.cs",
+              "DocumentMoniker": "D:\\MOM\\MOM\\Controllers\\MeetingTypeController.cs",
+              "RelativeDocumentMoniker": "MOM\\Controllers\\MeetingTypeController.cs",
+              "ToolTip": "D:\\MOM\\MOM\\Controllers\\MeetingTypeController.cs",
+              "RelativeToolTip": "MOM\\Controllers\\MeetingTypeController.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAkwJIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T02:54:42.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StaffAddEdit.cshtml",
+              "DocumentMoniker": "D:\\MOM\\MOM\\Views\\Staff\\StaffAddEdit.cshtml",
+              "RelativeDocumentMoniker": "MOM\\Views\\Staff\\StaffAddEdit.cshtml",
+              "ToolTip": "D:\\MOM\\MOM\\Views\\Staff\\StaffAddEdit.cshtml",
+              "RelativeToolTip": "MOM\\Views\\Staff\\StaffAddEdit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwKwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T05:18:59.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\MOM\\MOM\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MOM\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\MOM\\MOM\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MOM\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T04:32:02.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MeetingList.cshtml",
+              "DocumentMoniker": "D:\\MOM\\MOM\\Views\\Meeting\\MeetingList.cshtml",
+              "RelativeDocumentMoniker": "MOM\\Views\\Meeting\\MeetingList.cshtml",
+              "ToolTip": "D:\\MOM\\MOM\\Views\\Meeting\\MeetingList.cshtml",
+              "RelativeToolTip": "MOM\\Views\\Meeting\\MeetingList.cshtml",
+              "ViewState": "AgIAALYCAAAAAAAAAAAowM8CAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T05:22:09.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MeetingsModel.cs",
+              "DocumentMoniker": "D:\\MOM\\MOM\\Models\\MeetingsModel.cs",
+              "RelativeDocumentMoniker": "MOM\\Models\\MeetingsModel.cs",
+              "ToolTip": "D:\\MOM\\MOM\\Models\\MeetingsModel.cs",
+              "RelativeToolTip": "MOM\\Models\\MeetingsModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T02:30:34.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StaffModel.cs",
+              "DocumentMoniker": "D:\\MOM\\MOM\\Models\\StaffModel.cs",
+              "RelativeDocumentMoniker": "MOM\\Models\\StaffModel.cs",
+              "ToolTip": "D:\\MOM\\MOM\\Models\\StaffModel.cs",
+              "RelativeToolTip": "MOM\\Models\\StaffModel.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T02:22:03.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DepartmentAddEdit.cshtml",
+              "DocumentMoniker": "D:\\MOM\\MOM\\Views\\Department\\DepartmentAddEdit.cshtml",
+              "RelativeDocumentMoniker": "MOM\\Views\\Department\\DepartmentAddEdit.cshtml",
+              "ToolTip": "D:\\MOM\\MOM\\Views\\Department\\DepartmentAddEdit.cshtml",
+              "RelativeToolTip": "MOM\\Views\\Department\\DepartmentAddEdit.cshtml",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAAAHYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T07:21:32.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MeetingTypeList.cshtml",
+              "DocumentMoniker": "D:\\MOM\\MOM\\Views\\MeetingType\\MeetingTypeList.cshtml",
+              "RelativeDocumentMoniker": "MOM\\Views\\MeetingType\\MeetingTypeList.cshtml",
+              "ToolTip": "D:\\MOM\\MOM\\Views\\MeetingType\\MeetingTypeList.cshtml",
+              "RelativeToolTip": "MOM\\Views\\MeetingType\\MeetingTypeList.cshtml",
+              "ViewState": "AgIAAJ0BAAAAAAAAAAAAAMABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T04:59:41.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
               "Title": "MeetingTypeAddEdit.cshtml",
               "DocumentMoniker": "D:\\MOM\\MOM\\Views\\MeetingType\\MeetingTypeAddEdit.cshtml",
               "RelativeDocumentMoniker": "MOM\\Views\\MeetingType\\MeetingTypeAddEdit.cshtml",
@@ -391,7 +403,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "MeetingMembersAddEdit.cshtml",
               "DocumentMoniker": "D:\\MOM\\MOM\\Views\\MeetingMember\\MeetingMembersAddEdit.cshtml",
               "RelativeDocumentMoniker": "MOM\\Views\\MeetingMember\\MeetingMembersAddEdit.cshtml",
@@ -400,18 +412,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAJUAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-12-27T05:24:01.099Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "MeetingMemberController.cs",
-              "DocumentMoniker": "D:\\MOM\\MOM\\Controllers\\MeetingMemberController.cs",
-              "RelativeDocumentMoniker": "MOM\\Controllers\\MeetingMemberController.cs",
-              "ToolTip": "D:\\MOM\\MOM\\Controllers\\MeetingMemberController.cs",
-              "RelativeToolTip": "MOM\\Controllers\\MeetingMemberController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-27T05:22:48.236Z"
             },
             {
               "$type": "Document",

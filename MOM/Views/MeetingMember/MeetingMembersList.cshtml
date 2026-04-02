@@ -1,4 +1,4 @@
-﻿@model List<MOM.Models.MeetingMemberModel>
+@model List<MOM.Models.MeetingMemberModel>
 
 <style>
     :root {
@@ -162,6 +162,24 @@
         background: rgba(139, 146, 168, 0.1);
         color: var(--text-secondary);
         border: 1px solid var(--border-color);
+    }
+
+    .btn-clear:hover {
+        background: var(--hover-bg);
+        color: var(--text-primary);
+    }
+
+    .btn-export {
+        background: rgba(79, 172, 254, 0.1);
+        color: #4facfe;
+        border: 1px solid rgba(79, 172, 254, 0.3);
+    }
+
+    .btn-export:hover {
+        background: rgba(79, 172, 254, 0.2);
+        color: #00f2fe;
+        border-color: #4facfe;
+        transform: translateY(-2px);
     }
 
     .btn-primary {
@@ -339,25 +357,29 @@
         </div>
     </div>
 
-    <!-- Action Bar -->
     <div class="action-bar">
-        <div class="search-container">
+        <form method="post" asp-action="MeetingMembersList" asp-controller="MeetingMember" class="search-container">
             <div class="search-box">
                 <i class="bi bi-search search-icon"></i>
-                <input type="text" placeholder="Search members or meetings..." id="searchInput">
+                <input type="text" name="SearchText" id="SearchText" 
+                       placeholder="Search members or meetings..." value="@ViewBag.SearchText">
             </div>
-            <button class="btn btn-search" onclick="searchMembers()">
+            <button type="submit" class="btn btn-search">
                 Search
             </button>
-            <button class="btn btn-clear" onclick="clearSearch()">
+            <a href="@Url.Action("MeetingMembersList", "MeetingMember")" class="btn btn-clear">
                 Clear
-            </button>
-        </div>
+            </a>
+        </form>
         <div class="action-buttons">
             <a class="btn btn-primary" asp-controller="MeetingMember" asp-action="MeetingMembersAddEdit">
                 <i class="bi bi-plus-circle"></i>
                 Add Member
             </a>
+            <button class="btn btn-export" onclick="exportToExcel()">
+                <i class="bi bi-file-earmark-excel"></i>
+                Export
+            </button>
         </div>
         <div class="total-count">
             Total Participants: <strong>@(Model != null ? Model.Count() : 0)</strong>
@@ -454,34 +476,12 @@
 </div>
 
 <script>
-    function searchMembers() {
-        const searchTerm = document.getElementById('searchInput').value.toLowerCase();
-        const rows = document.querySelectorAll('tbody tr');
-
-        rows.forEach(row => {
-            const nameElement = row.querySelector('.member-name');
-            const dateElement = row.cells[1]; // Meeting Date
-            
-            if (nameElement) {
-                const name = nameElement.textContent.toLowerCase();
-                const date = dateElement.textContent.toLowerCase();
-                
-                if (name.includes(searchTerm) || date.includes(searchTerm)) {
-                    row.style.display = '';
-                } else {
-                    row.style.display = 'none';
-                }
-            }
-        });
-    }
-
-    document.getElementById('searchInput').addEventListener('input', searchMembers);
-
-    function clearSearch() {
-        document.getElementById('searchInput').value = '';
-        const rows = document.querySelectorAll('tbody tr');
-        rows.forEach(row => {
-            row.style.display = '';
-        });
+    function exportToExcel() {
+        var searchText = document.getElementById("SearchText").value;
+        var url = '@Url.Action("ExportMeetingMembersToExcel", "MeetingMember")';
+        if (searchText) {
+            url += '?searchText=' + encodeURIComponent(searchText);
+        }
+        window.location.href = url;
     }
 </script>

@@ -1,7 +1,9 @@
-﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.Data.SqlClient;
 using MOM.Models;
+using ClosedXML.Excel;
+using System.IO;
 
 namespace MOM.Controllers
 {
@@ -16,7 +18,28 @@ namespace MOM.Controllers
 
         #region Staff List
 
+        [HttpGet]
         public IActionResult StaffList()
+        {
+            List<StaffModel> list = GetStaffList(null);
+            return View(list);
+        }
+
+        [HttpPost]
+        public IActionResult StaffList(IFormCollection formData)
+        {
+            string searchText = formData["SearchText"].ToString();
+
+            if (string.IsNullOrWhiteSpace(searchText))
+                searchText = null;
+
+            ViewBag.SearchText = searchText;
+
+            List<StaffModel> list = GetStaffList(searchText);
+            return View(list);
+        }
+
+        private List<StaffModel> GetStaffList(string searchText)
         {
             List<StaffModel> stafflist = new List<StaffModel>();
 
@@ -27,6 +50,11 @@ namespace MOM.Controllers
                     SqlCommand command = connection.CreateCommand();
                     command.CommandType = System.Data.CommandType.StoredProcedure;
                     command.CommandText = "PR_MOM_Staff_SelectAll";
+
+                    if (searchText != null)
+                        command.Parameters.AddWithValue("@SearchText", searchText);
+                    else
+                        command.Parameters.AddWithValue("@SearchText", DBNull.Value);
 
                     connection.Open();
                     SqlDataReader reader = command.ExecuteReader();
@@ -41,7 +69,6 @@ namespace MOM.Controllers
                             EmailAddress = reader["EmailAddress"].ToString(),
                             DepartmentName = reader["DepartmentName"].ToString(),
                             Created = Convert.ToDateTime(reader["Created"])
-                            // Note: PR_MOM_Staff_SelectAll does not return Remarks or DepartmentID
                         };
 
                         stafflist.Add(staff);
@@ -53,11 +80,56 @@ namespace MOM.Controllers
                 TempData["ErrorMessage"] = "Error loading staff list: " + ex.Message;
             }
 
-            return View(stafflist);
+            return stafflist;
         }
 
         #endregion
 
+
+        #region Export Staff to Excel
+        public IActionResult ExportStaffToExcel(string searchText)
+        {
+            var list = GetStaffList(searchText);
+            using (var workbook = new XLWorkbook())
+            {
+                var worksheet = workbook.Worksheets.Add("Staff");
+                var currentRow = 1;
+
+                // Headers
+                worksheet.Cell(currentRow, 1).Value = "Staff Name";
+                worksheet.Cell(currentRow, 2).Value = "Mobile No";
+                worksheet.Cell(currentRow, 3).Value = "Email Address";
+                worksheet.Cell(currentRow, 4).Value = "Department";
+                worksheet.Cell(currentRow, 5).Value = "Created Date";
+
+                // Styling headers
+                var headerRange = worksheet.Range(currentRow, 1, currentRow, 5);
+                headerRange.Style.Font.Bold = true;
+                headerRange.Style.Fill.BackgroundColor = XLColor.BabyBlue;
+                headerRange.Style.Border.OutsideBorder = XLBorderStyleValues.Thin;
+
+                // Data
+                foreach (var item in list)
+                {
+                    currentRow++;
+                    worksheet.Cell(currentRow, 1).Value = item.StaffName;
+                    worksheet.Cell(currentRow, 2).Value = item.MobileNo;
+                    worksheet.Cell(currentRow, 3).Value = item.EmailAddress;
+                    worksheet.Cell(currentRow, 4).Value = item.DepartmentName;
+                    worksheet.Cell(currentRow, 5).Value = item.Created.ToString("g");
+                }
+
+                worksheet.Columns().AdjustToContents();
+
+                using (var stream = new MemoryStream())
+                {
+                    workbook.SaveAs(stream);
+                    var content = stream.ToArray();
+                    return File(content, "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", $"Staff_{DateTime.Now:yyyyMMddHHmmss}.xlsx");
+                }
+            }
+        }
+        #endregion
 
         #region Staff Add / Edit
 

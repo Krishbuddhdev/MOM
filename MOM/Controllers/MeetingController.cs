@@ -3,6 +3,8 @@ using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.Data.SqlClient;
 using MOM.Models;
 using System.Data;
+using ClosedXML.Excel;
+using System.IO;
 
 namespace MOM.Controllers
 {
@@ -10,7 +12,28 @@ namespace MOM.Controllers
     {
         private const string connectionString = "Data Source=LAPTOP-6H78R4HF\\SQLEXPRESS;Initial Catalog=MOM;Integrated Security=True;TrustServerCertificate=True";
 
+        [HttpGet]
         public IActionResult MeetingList()
+        {
+            List<MeetingsModel> list = GetMeetingList(null);
+            return View(list);
+        }
+
+        [HttpPost]
+        public IActionResult MeetingList(IFormCollection formData)
+        {
+            string searchText = formData["SearchText"].ToString();
+
+            if (string.IsNullOrWhiteSpace(searchText))
+                searchText = null;
+
+            ViewBag.SearchText = searchText;
+
+            List<MeetingsModel> list = GetMeetingList(searchText);
+            return View(list);
+        }
+
+        private List<MeetingsModel> GetMeetingList(string searchText)
         {
             List<MeetingsModel> meetingList = new List<MeetingsModel>();
             try
@@ -20,6 +43,11 @@ namespace MOM.Controllers
                     SqlCommand command = connection.CreateCommand();
                     command.CommandType = CommandType.StoredProcedure;
                     command.CommandText = "PR_MOM_Meetings_SelectAll";
+
+                    if (searchText != null)
+                        command.Parameters.AddWithValue("@SearchText", searchText);
+                    else
+                        command.Parameters.AddWithValue("@SearchText", DBNull.Value);
 
                     connection.Open();
                     SqlDataReader reader = command.ExecuteReader();
@@ -45,8 +73,53 @@ namespace MOM.Controllers
                 TempData["ErrorMessage"] = "Error loading meetings: " + ex.Message;
             }
 
-            return View(meetingList);
+            return meetingList;
         }
+
+        #region Export Meetings to Excel
+        public IActionResult ExportMeetingsToExcel(string searchText)
+        {
+            var list = GetMeetingList(searchText);
+            using (var workbook = new XLWorkbook())
+            {
+                var worksheet = workbook.Worksheets.Add("Meetings");
+                var currentRow = 1;
+
+                // Headers
+                worksheet.Cell(currentRow, 1).Value = "Meeting Date";
+                worksheet.Cell(currentRow, 2).Value = "Meeting Type";
+                worksheet.Cell(currentRow, 3).Value = "Venue";
+                worksheet.Cell(currentRow, 4).Value = "Department";
+                worksheet.Cell(currentRow, 5).Value = "Created Date";
+
+                // Styling headers
+                var headerRange = worksheet.Range(currentRow, 1, currentRow, 5);
+                headerRange.Style.Font.Bold = true;
+                headerRange.Style.Fill.BackgroundColor = XLColor.BabyBlue;
+                headerRange.Style.Border.OutsideBorder = XLBorderStyleValues.Thin;
+
+                // Data
+                foreach (var item in list)
+                {
+                    currentRow++;
+                    worksheet.Cell(currentRow, 1).Value = item.MeetingDate.ToString("g");
+                    worksheet.Cell(currentRow, 2).Value = item.MeetingTypeName;
+                    worksheet.Cell(currentRow, 3).Value = item.MeetingVenueName;
+                    worksheet.Cell(currentRow, 4).Value = item.DepartmentName;
+                    worksheet.Cell(currentRow, 5).Value = item.Created.ToString("g");
+                }
+
+                worksheet.Columns().AdjustToContents();
+
+                using (var stream = new MemoryStream())
+                {
+                    workbook.SaveAs(stream);
+                    var content = stream.ToArray();
+                    return File(content, "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", $"Meetings_{DateTime.Now:yyyyMMddHHmmss}.xlsx");
+                }
+            }
+        }
+        #endregion
 
         [HttpGet]
         public IActionResult MeetingAddEdit(int? MeetingID)

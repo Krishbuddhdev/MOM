@@ -3,6 +3,8 @@ using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.Data.SqlClient;
 using MOM.Models;
 using System.Data;
+using ClosedXML.Excel;
+using System.IO;
 
 namespace MOM.Controllers
 {
@@ -11,7 +13,28 @@ namespace MOM.Controllers
         private const string connectionString = "Data Source=LAPTOP-6H78R4HF\\SQLEXPRESS;Initial Catalog=MOM;Integrated Security=True;TrustServerCertificate=True";
 
         #region List
+        [HttpGet]
         public IActionResult MeetingMembersList()
+        {
+            List<MeetingMemberModel> list = GetMeetingMembersList(null);
+            return View(list);
+        }
+
+        [HttpPost]
+        public IActionResult MeetingMembersList(IFormCollection formData)
+        {
+            string searchText = formData["SearchText"].ToString();
+
+            if (string.IsNullOrWhiteSpace(searchText))
+                searchText = null;
+
+            ViewBag.SearchText = searchText;
+
+            List<MeetingMemberModel> list = GetMeetingMembersList(searchText);
+            return View(list);
+        }
+
+        private List<MeetingMemberModel> GetMeetingMembersList(string searchText)
         {
             List<MeetingMemberModel> list = new List<MeetingMemberModel>();
             try
@@ -21,6 +44,12 @@ namespace MOM.Controllers
                     SqlCommand command = connection.CreateCommand();
                     command.CommandType = CommandType.StoredProcedure;
                     command.CommandText = "PR_MOM_MeetingMember_SelectAll";
+
+                    if (searchText != null)
+                        command.Parameters.AddWithValue("@SearchText", searchText);
+                    else
+                        command.Parameters.AddWithValue("@SearchText", DBNull.Value);
+
                     connection.Open();
                     SqlDataReader reader = command.ExecuteReader();
                     while (reader.Read())
@@ -28,7 +57,6 @@ namespace MOM.Controllers
                         list.Add(new MeetingMemberModel
                         {
                             MeetingMemberID = Convert.ToInt32(reader["MeetingMemberID"]),
-                            // Note: PR_MOM_MeetingMember_SelectAll in SQL doesn't return MeetingID/StaffID
                             IsPresent = Convert.ToBoolean(reader["IsPresent"]),
                             Remarks = reader["Remarks"]?.ToString(),
                             StaffName = reader["StaffName"]?.ToString(),
@@ -41,7 +69,7 @@ namespace MOM.Controllers
             {
                 TempData["ErrorMessage"] = "Error loading members: " + ex.Message;
             }
-            return View(list);
+            return list;
         }
         #endregion
 
@@ -148,6 +176,49 @@ namespace MOM.Controllers
                 TempData["ErrorMessage"] = "Error deleting member: " + ex.Message;
             }
             return RedirectToAction("MeetingMembersList");
+        }
+        #endregion
+
+        #region Export to Excel
+        public IActionResult ExportMeetingMembersToExcel(string searchText)
+        {
+            var list = GetMeetingMembersList(searchText);
+            using (var workbook = new XLWorkbook())
+            {
+                var worksheet = workbook.Worksheets.Add("Meeting Members");
+                var currentRow = 1;
+
+                // Headers
+                worksheet.Cell(currentRow, 1).Value = "Staff Member";
+                worksheet.Cell(currentRow, 2).Value = "Meeting Date";
+                worksheet.Cell(currentRow, 3).Value = "Status";
+                worksheet.Cell(currentRow, 4).Value = "Remarks";
+
+                // Styling headers
+                var headerRange = worksheet.Range(currentRow, 1, currentRow, 4);
+                headerRange.Style.Font.Bold = true;
+                headerRange.Style.Fill.BackgroundColor = XLColor.BabyBlue;
+                headerRange.Style.Border.OutsideBorder = XLBorderStyleValues.Thin;
+
+                // Data
+                foreach (var item in list)
+                {
+                    currentRow++;
+                    worksheet.Cell(currentRow, 1).Value = item.StaffName;
+                    worksheet.Cell(currentRow, 2).Value = item.MeetingDate?.ToString("g");
+                    worksheet.Cell(currentRow, 3).Value = item.IsPresent ? "Present" : "Absent";
+                    worksheet.Cell(currentRow, 4).Value = item.Remarks;
+                }
+
+                worksheet.Columns().AdjustToContents();
+
+                using (var stream = new MemoryStream())
+                {
+                    workbook.SaveAs(stream);
+                    var content = stream.ToArray();
+                    return File(content, "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", $"MeetingMembers_{DateTime.Now:yyyyMMddHHmmss}.xlsx");
+                }
+            }
         }
         #endregion
 
